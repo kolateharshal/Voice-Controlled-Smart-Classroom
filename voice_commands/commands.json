@@ -1,0 +1,857 @@
+{
+  "Dashboard": [
+    {
+      "title": "Open Dashboard",
+      "intent": "OPEN_DASHBOARD",
+      "category": "Dashboard",
+      "icon": "bi-grid-1x2-fill",
+      "examples": [
+        "open dashboard",
+        "go to dashboard",
+        "show dashboard",
+        "dashboard kholo (Hindi)",
+        "dashboard ughada (Marathi)",
+        "home kholo (Hindi)",
+        "home ughada (Marathi)"
+      ]
+    },
+    {
+      "title": "Open Compiler",
+      "intent": "OPEN_COMPILER",
+      "category": "Dashboard",
+      "icon": "bi-code-square",
+      "examples": [
+        "open compiler",
+        "go to compiler",
+        "launch compiler",
+        "compiler kholo (Hindi)",
+        "compiler ughada (Marathi)",
+        "compiler chalu karo (Hindi)",
+        "compiler suru kara (Marathi)"
+      ]
+    },
+    {
+      "title": "Open Presentation",
+      "intent": "OPEN_PRESENTATION",
+      "category": "Dashboard",
+      "icon": "bi-file-slides",
+      "examples": [
+        "open presentation",
+        "go to presentation",
+        "open slides",
+        "presentation kholo (Hindi)",
+        "presentation ughada (Marathi)"
+      ]
+    },
+    {
+      "title": "Open Whiteboard",
+      "intent": "OPEN_WHITEBOARD",
+      "category": "Dashboard",
+      "icon": "bi-easel",
+      "examples": [
+        "open whiteboard",
+        "go to whiteboard",
+        "open drawing board",
+        "whiteboard kholo (Hindi)",
+        "whiteboard ughada (Marathi)",
+        "board kholo (Hindi)",
+        "board ughada (Marathi)"
+      ]
+    },
+    {
+      "title": "Open Profile",
+      "intent": "OPEN_PROFILE",
+      "category": "Dashboard",
+      "icon": "bi-person-circle",
+      "examples": [
+        "open profile",
+        "go to profile",
+        "show profile",
+        "profile kholo (Hindi)",
+        "profile ughada (Marathi)",
+        "meri profile kholo (Hindi)",
+        "maza profile ughada (Marathi)"
+      ]
+    },
+    {
+      "title": "Open Settings",
+      "intent": "OPEN_SETTINGS",
+      "category": "Dashboard",
+      "icon": "bi-gear-fill",
+      "examples": [
+        "open settings",
+        "go to settings",
+        "system settings"
+      ]
+    }
+  ],
+  "Coding Commands": {
+    "File": [
+      {
+        "title": "New File",
+        "intent": "NEW_FILE",
+        "category": "File",
+        "icon": "bi-file-earmark-plus",
+        "examples": [
+          "new file",
+          "create file",
+          "start new file",
+          "nayi file (Hindi)",
+          "navin file (Marathi)"
+        ]
+      },
+      {
+        "title": "Open File",
+        "intent": "OPEN_FILE",
+        "category": "File",
+        "icon": "bi-folder2-open",
+        "examples": [
+          "open file",
+          "browse file",
+          "open source file"
+        ]
+      },
+      {
+        "title": "Save File",
+        "intent": "SAVE_FILE",
+        "category": "File",
+        "icon": "bi-floppy",
+        "examples": [
+          "save file",
+          "save code",
+          "store file",
+          "file save karo (Hindi)",
+          "file save kara (Marathi)",
+          "code save karo (Hindi)",
+          "code save kara (Marathi)"
+        ]
+      }
+    ],
+    "Execution": [
+      {
+        "title": "Compile",
+        "intent": "COMPILE_CODE",
+        "category": "Execution",
+        "icon": "bi-gear-wide-connected",
+        "examples": [
+          "compile",
+          "compile code",
+          "build project"
+        ]
+      },
+      {
+        "title": "Run Code",
+        "intent": "RUN_CODE",
+        "category": "Execution",
+        "icon": "bi-play-fill",
+        "examples": [
+          "run code",
+          "execute program",
+          "compile and run",
+          "code chalao (Hindi)",
+          "code chalva (Marathi)",
+          "program chalao (Hindi)",
+          "program chalva (Marathi)"
+        ]
+      },
+      {
+        "title": "Debug",
+        "intent": "DEBUG_CODE",
+        "category": "Execution",
+        "icon": "bi-bug",
+        "examples": [
+          "debug code",
+          "start debugging",
+          "inspect program",
+          "debug karo (Hindi)",
+          "debug kara (Marathi)",
+          "error hatao (Hindi)",
+          "error kadha (Marathi)"
+        ]
+      },
+      {
+        "title": "Stop Execution",
+        "intent": "STOP_EXECUTION",
+        "category": "Execution",
+        "icon": "bi-stop-circle",
+        "examples": [
+          "stop execution",
+          "stop program",
+          "abort execution"
+        ]
+      }
+    ],
+    "Dictation": [
+      {
+        "title": "Start Dictation",
+        "intent": "START_DICTATION",
+        "category": "Dictation",
+        "icon": "bi-mic-fill",
+        "examples": [
+          "start dictation",
+          "begin dictation",
+          "enable voice typing"
+        ]
+      },
+      {
+        "title": "Stop Dictation",
+        "intent": "STOP_DICTATION",
+        "category": "Dictation",
+        "icon": "bi-mic-mute-fill",
+        "examples": [
+          "stop dictation",
+          "end dictation",
+          "disable voice typing"
+        ]
+      },
+      {
+        "title": "Pause Dictation",
+        "intent": "PAUSE_DICTATION",
+        "category": "Dictation",
+        "icon": "bi-pause-circle",
+        "examples": [
+          "pause dictation",
+          "hold dictation",
+          "pause voice typing"
+        ]
+      },
+      {
+        "title": "Resume Dictation",
+        "intent": "RESUME_DICTATION",
+        "category": "Dictation",
+        "icon": "bi-play-circle",
+        "examples": [
+          "resume dictation",
+          "continue dictation",
+          "resume voice typing"
+        ]
+      }
+    ],
+    "Editor": [
+      {
+        "title": "Copy",
+        "intent": "COPY",
+        "category": "Editor",
+        "icon": "bi-clipboard",
+        "examples": [
+          "copy",
+          "copy code",
+          "copy selection"
+        ]
+      },
+      {
+        "title": "Cut",
+        "intent": "CUT",
+        "category": "Editor",
+        "icon": "bi-scissors",
+        "examples": [
+          "cut",
+          "cut line",
+          "cut selection"
+        ]
+      },
+      {
+        "title": "Paste",
+        "intent": "PASTE",
+        "category": "Editor",
+        "icon": "bi-clipboard-check",
+        "examples": [
+          "paste",
+          "paste code",
+          "paste clipboard"
+        ]
+      },
+      {
+        "title": "Undo",
+        "intent": "UNDO",
+        "category": "Editor",
+        "icon": "bi-arrow-counterclockwise",
+        "examples": [
+          "undo",
+          "undo last action",
+          "revert change"
+        ]
+      },
+      {
+        "title": "Redo",
+        "intent": "REDO",
+        "category": "Editor",
+        "icon": "bi-arrow-clockwise",
+        "examples": [
+          "redo",
+          "redo last action",
+          "repeat change"
+        ]
+      },
+      {
+        "title": "Select All",
+        "intent": "SELECT_ALL",
+        "category": "Editor",
+        "icon": "bi-check2-all",
+        "examples": [
+          "select all",
+          "highlight all",
+          "select everything"
+        ]
+      },
+      {
+        "title": "Delete Line",
+        "intent": "DELETE_LINE",
+        "category": "Editor",
+        "icon": "bi-trash3",
+        "examples": [
+          "delete line",
+          "remove line",
+          "erase line"
+        ]
+      },
+      {
+        "title": "Find",
+        "intent": "FIND",
+        "category": "Editor",
+        "icon": "bi-search",
+        "examples": [
+          "find",
+          "search code",
+          "find text"
+        ]
+      },
+      {
+        "title": "Replace",
+        "intent": "REPLACE",
+        "category": "Editor",
+        "icon": "bi-arrow-left-right",
+        "examples": [
+          "replace",
+          "find and replace",
+          "replace text"
+        ]
+      },
+      {
+        "title": "Comment Line",
+        "intent": "COMMENT_LINE",
+        "category": "Editor",
+        "icon": "bi-chat-left-dots",
+        "examples": [
+          "comment line",
+          "comment code",
+          "add comment"
+        ]
+      },
+      {
+        "title": "Uncomment Line",
+        "intent": "UNCOMMENT_LINE",
+        "category": "Editor",
+        "icon": "bi-chat-left",
+        "examples": [
+          "uncomment line",
+          "remove comment",
+          "uncomment code"
+        ]
+      }
+    ],
+    "Cursor": [
+      {
+        "title": "Cursor Left",
+        "intent": "CURSOR_LEFT",
+        "category": "Cursor",
+        "icon": "bi-arrow-left",
+        "examples": [
+          "move left",
+          "cursor left",
+          "go left"
+        ]
+      },
+      {
+        "title": "Cursor Right",
+        "intent": "CURSOR_RIGHT",
+        "category": "Cursor",
+        "icon": "bi-arrow-right",
+        "examples": [
+          "move right",
+          "cursor right",
+          "go right"
+        ]
+      },
+      {
+        "title": "Cursor Up",
+        "intent": "CURSOR_UP",
+        "category": "Cursor",
+        "icon": "bi-arrow-up",
+        "examples": [
+          "move up",
+          "cursor up",
+          "line up"
+        ]
+      },
+      {
+        "title": "Cursor Down",
+        "intent": "CURSOR_DOWN",
+        "category": "Cursor",
+        "icon": "bi-arrow-down",
+        "examples": [
+          "move down",
+          "cursor down",
+          "line down"
+        ]
+      },
+      {
+        "title": "Go To Line",
+        "intent": "GOTO_LINE",
+        "category": "Cursor",
+        "icon": "bi-list-ol",
+        "examples": [
+          "go to line five",
+          "jump to line ten",
+          "line twenty"
+        ]
+      }
+    ],
+    "Diagnostics": [
+      {
+        "title": "Show Errors",
+        "intent": "SHOW_ERRORS",
+        "category": "Diagnostics",
+        "icon": "bi-exclamation-triangle",
+        "examples": [
+          "show errors",
+          "display errors",
+          "show diagnostics"
+        ]
+      },
+      {
+        "title": "Next Error",
+        "intent": "NEXT_ERROR",
+        "category": "Diagnostics",
+        "icon": "bi-arrow-down-circle",
+        "examples": [
+          "next error",
+          "next diagnostic",
+          "go to next error"
+        ]
+      },
+      {
+        "title": "Previous Error",
+        "intent": "PREVIOUS_ERROR",
+        "category": "Diagnostics",
+        "icon": "bi-arrow-up-circle",
+        "examples": [
+          "previous error",
+          "prev diagnostic",
+          "go to previous error"
+        ]
+      },
+      {
+        "title": "Explain Error",
+        "intent": "EXPLAIN_ERROR",
+        "category": "Diagnostics",
+        "icon": "bi-lightbulb",
+        "examples": [
+          "explain error",
+          "explain diagnostic",
+          "why did this error happen"
+        ]
+      },
+      {
+        "title": "Clear Diagnostics",
+        "intent": "CLEAR_DIAGNOSTICS",
+        "category": "Diagnostics",
+        "icon": "bi-check-circle",
+        "examples": [
+          "clear diagnostics",
+          "reset diagnostics",
+          "remove error markers"
+        ]
+      }
+    ]
+  },
+  "Presentation": [
+    {
+      "title": "Open PDF",
+      "intent": "OPEN_PDF",
+      "category": "Presentation",
+      "icon": "bi-file-earmark-pdf",
+      "examples": [
+        "open pdf",
+        "load pdf",
+        "upload presentation"
+      ]
+    },
+    {
+      "title": "Open PPT",
+      "intent": "OPEN_PPT",
+      "category": "Presentation",
+      "icon": "bi-file-earmark-ppt",
+      "examples": [
+        "open ppt",
+        "open powerpoint",
+        "load ppt"
+      ]
+    },
+    {
+      "title": "Next Slide",
+      "intent": "NEXT_SLIDE",
+      "category": "Presentation",
+      "icon": "bi-chevron-right",
+      "examples": [
+        "next slide",
+        "go to next slide",
+        "slide forward",
+        "agli slide (Hindi)",
+        "pudchi slide (Marathi)",
+        "aage jao (Hindi)",
+        "pudhe ja (Marathi)"
+      ]
+    },
+    {
+      "title": "Previous Slide",
+      "intent": "PREVIOUS_SLIDE",
+      "category": "Presentation",
+      "icon": "bi-chevron-left",
+      "examples": [
+        "previous slide",
+        "go to previous slide",
+        "slide backward",
+        "pichli slide (Hindi)",
+        "magchi slide (Marathi)",
+        "piche jao (Hindi)",
+        "mage ja (Marathi)"
+      ]
+    },
+    {
+      "title": "First Slide",
+      "intent": "FIRST_SLIDE",
+      "category": "Presentation",
+      "icon": "bi-chevron-double-left",
+      "examples": [
+        "first slide",
+        "go to first slide",
+        "start presentation"
+      ]
+    },
+    {
+      "title": "Last Slide",
+      "intent": "LAST_SLIDE",
+      "category": "Presentation",
+      "icon": "bi-chevron-double-right",
+      "examples": [
+        "last slide",
+        "go to last slide",
+        "final slide"
+      ]
+    },
+    {
+      "title": "Go To Slide",
+      "intent": "GOTO_SLIDE",
+      "category": "Presentation",
+      "icon": "bi-hash",
+      "examples": [
+        "go to slide five",
+        "jump to slide ten",
+        "slide number three"
+      ]
+    },
+    {
+      "title": "Zoom In",
+      "intent": "ZOOM_IN",
+      "category": "Presentation",
+      "icon": "bi-zoom-in",
+      "examples": [
+        "zoom in",
+        "increase zoom",
+        "magnify slide"
+      ]
+    },
+    {
+      "title": "Zoom Out",
+      "intent": "ZOOM_OUT",
+      "category": "Presentation",
+      "icon": "bi-zoom-out",
+      "examples": [
+        "zoom out",
+        "decrease zoom",
+        "shrink slide"
+      ]
+    },
+    {
+      "title": "Fullscreen",
+      "intent": "FULLSCREEN",
+      "category": "Presentation",
+      "icon": "bi-fullscreen",
+      "examples": [
+        "fullscreen",
+        "enter fullscreen",
+        "maximize presentation"
+      ]
+    },
+    {
+      "title": "Exit Fullscreen",
+      "intent": "EXIT_FULLSCREEN",
+      "category": "Presentation",
+      "icon": "bi-fullscreen-exit",
+      "examples": [
+        "exit fullscreen",
+        "leave fullscreen",
+        "normal view"
+      ]
+    },
+    {
+      "title": "Scroll Up",
+      "intent": "SCROLL_UP",
+      "category": "Presentation",
+      "icon": "bi-arrow-up-square",
+      "examples": [
+        "scroll up",
+        "page up",
+        "scroll upward",
+        "scroll upar (Hindi)",
+        "scroll var (Marathi)",
+        "upar (Hindi)",
+        "var (Marathi)"
+      ]
+    },
+    {
+      "title": "Scroll Down",
+      "intent": "SCROLL_DOWN",
+      "category": "Presentation",
+      "icon": "bi-arrow-down-square",
+      "examples": [
+        "scroll down",
+        "page down",
+        "scroll downward",
+        "scroll neeche (Hindi)",
+        "scroll khali (Marathi)",
+        "neeche (Hindi)",
+        "khali (Marathi)"
+      ]
+    }
+  ],
+  "Whiteboard": [
+    {
+      "title": "Pen",
+      "intent": "SELECT_PEN",
+      "category": "Whiteboard",
+      "icon": "bi-pen",
+      "examples": [
+        "pen",
+        "select pen",
+        "use pen"
+      ]
+    },
+    {
+      "title": "Brush",
+      "intent": "SELECT_BRUSH",
+      "category": "Whiteboard",
+      "icon": "bi-brush",
+      "examples": [
+        "brush",
+        "select brush",
+        "marker"
+      ]
+    },
+    {
+      "title": "Eraser",
+      "intent": "ERASER",
+      "category": "Whiteboard",
+      "icon": "bi-eraser",
+      "examples": [
+        "eraser",
+        "erase",
+        "select eraser"
+      ]
+    },
+    {
+      "title": "Rectangle",
+      "intent": "DRAW_RECTANGLE",
+      "category": "Whiteboard",
+      "icon": "bi-square",
+      "examples": [
+        "draw rectangle",
+        "rectangle",
+        "draw box"
+      ]
+    },
+    {
+      "title": "Circle",
+      "intent": "DRAW_CIRCLE",
+      "category": "Whiteboard",
+      "icon": "bi-circle",
+      "examples": [
+        "draw circle",
+        "circle",
+        "create circle"
+      ]
+    },
+    {
+      "title": "Line",
+      "intent": "DRAW_LINE",
+      "category": "Whiteboard",
+      "icon": "bi-slash-lg",
+      "examples": [
+        "draw line",
+        "line",
+        "straight line"
+      ]
+    },
+    {
+      "title": "Arrow",
+      "intent": "DRAW_ARROW",
+      "category": "Whiteboard",
+      "icon": "bi-arrow-up-right",
+      "examples": [
+        "draw arrow",
+        "arrow",
+        "create arrow"
+      ]
+    },
+    {
+      "title": "Text",
+      "intent": "INSERT_TEXT",
+      "category": "Whiteboard",
+      "icon": "bi-fonts",
+      "examples": [
+        "insert text",
+        "add text",
+        "write text"
+      ]
+    },
+    {
+      "title": "Change Color",
+      "intent": "CHANGE_COLOR",
+      "category": "Whiteboard",
+      "icon": "bi-palette",
+      "examples": [
+        "change color to red",
+        "blue color",
+        "green color"
+      ]
+    },
+    {
+      "title": "Increase Brush Size",
+      "intent": "BRUSH_SIZE_UP",
+      "category": "Whiteboard",
+      "icon": "bi-plus-circle",
+      "examples": [
+        "increase brush size",
+        "brush bigger",
+        "larger brush"
+      ]
+    },
+    {
+      "title": "Decrease Brush Size",
+      "intent": "BRUSH_SIZE_DOWN",
+      "category": "Whiteboard",
+      "icon": "bi-dash-circle",
+      "examples": [
+        "decrease brush size",
+        "brush smaller",
+        "thin brush"
+      ]
+    },
+    {
+      "title": "Undo",
+      "intent": "UNDO",
+      "category": "Whiteboard",
+      "icon": "bi-arrow-counterclockwise",
+      "examples": [
+        "undo",
+        "undo drawing",
+        "undo stroke"
+      ]
+    },
+    {
+      "title": "Redo",
+      "intent": "REDO",
+      "category": "Whiteboard",
+      "icon": "bi-arrow-clockwise",
+      "examples": [
+        "redo",
+        "redo drawing",
+        "restore drawing"
+      ]
+    },
+    {
+      "title": "Save Board",
+      "intent": "SAVE_BOARD",
+      "category": "Whiteboard",
+      "icon": "bi-cloud-download",
+      "examples": [
+        "save board",
+        "save whiteboard",
+        "export board"
+      ]
+    },
+    {
+      "title": "Clear Board",
+      "intent": "CLEAR_BOARD",
+      "category": "Whiteboard",
+      "icon": "bi-trash3-fill",
+      "examples": [
+        "clear board",
+        "clear whiteboard",
+        "erase everything"
+      ]
+    }
+  ],
+  "Authentication & System": [
+    {
+      "title": "Login",
+      "intent": "LOGIN",
+      "category": "Authentication",
+      "icon": "bi-box-arrow-in-right",
+      "examples": [
+        "login",
+        "sign in",
+        "authenticate"
+      ]
+    },
+    {
+      "title": "Logout",
+      "intent": "LOGOUT",
+      "category": "Authentication",
+      "icon": "bi-box-arrow-right",
+      "examples": [
+        "logout",
+        "sign out",
+        "exit account",
+        "logout karo (Hindi)",
+        "logout kara (Marathi)",
+        "bahar niklo (Hindi)",
+        "baher pada (Marathi)"
+      ]
+    },
+    {
+      "title": "Voice Authentication",
+      "intent": "VOICE_AUTH",
+      "category": "Authentication",
+      "icon": "bi-soundwave",
+      "examples": [
+        "verify voice",
+        "authenticate voice",
+        "speaker verification"
+      ]
+    },
+    {
+      "title": "Cancel",
+      "intent": "CANCEL",
+      "category": "System",
+      "icon": "bi-x-circle",
+      "examples": [
+        "cancel",
+        "cancel operation",
+        "abort"
+      ]
+    },
+    {
+      "title": "Confirm",
+      "intent": "CONFIRM_YES",
+      "category": "System",
+      "icon": "bi-check2-circle",
+      "examples": [
+        "yes",
+        "confirm",
+        "proceed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+/* Visual Studio Code-Inspired Coding Workspace & AI Assistant Styling (Phase 5 & 6) */
+
+.compiler-workspace-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 64px);
+  overflow: hidden;
+  background-color: var(--color-bg-main);
+}
+
+/* Compiler Top Toolbar Bar */
+.compiler-toolbar {
+  height: 52px;
+  background-color: var(--color-bg-card);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  z-index: 10;
+}
+
+.compiler-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.compiler-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Workspace Split Wrapper (Main Grid + AI Assistant Sidebar) */
+.workspace-split-wrapper {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* VS Code Workspace Layout */
+.compiler-main-grid {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1.5rem;
+  overflow-y: auto;
+  gap: 1.25rem;
+}
+
+/* Monaco Editor Section */
+.editor-section {
+  background-color: var(--color-bg-card);
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-height: 380px;
+}
+
+.editor-header {
+  height: 36px;
+  background-color: rgba(0,0,0,0.03);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+#monacoEditorContainer {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+}
+
+/* Program Input (stdin) Panel */
+.program-input-section {
+  grid-area: input;
+  background-color: var(--color-bg-card);
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--color-border);
+}
+
+.input-header {
+  height: 36px;
+  background-color: rgba(0,0,0,0.03);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.program-stdin-textarea {
+  flex: 1;
+  width: 100%;
+  border: none;
+  resize: none;
+  padding: 0.875rem;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+  background-color: var(--color-bg-card);
+  color: var(--color-text-primary);
+  outline: none;
+}
+
+.program-stdin-textarea:focus {
+  background-color: var(--color-bg-card);
+  color: var(--color-text-primary);
+}
+
+/* Terminal-Style Output Panel */
+.compiler-output-section {
+  grid-area: terminal;
+  background-color: #1e1e1e;
+  color: #cccccc;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.output-header-bar {
+  height: 38px;
+  background-color: #252526;
+  border-bottom: 1px solid #333333;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.output-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #e7e7e7;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.output-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: #aaaaaa;
+}
+
+.output-body-terminal {
+  flex: 1;
+  padding: 0.875rem 1.25rem;
+  overflow-y: auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.output-body-terminal.stdout-text {
+  color: #4ec9b0;
+}
+
+.output-body-terminal.stderr-text {
+  color: #f14c4c;
+}
+
+.output-body-terminal.compile-error-text {
+  color: #cca700;
+}
+
+/* Execution Details Metrics Bar */
+.execution-details-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.details-badge {
+  background-color: #333333;
+  color: #ffffff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-family: var(--font-family-base);
+}
+
+/* Phase 6: AI Programming Assistant Panel Styling */
+.ai-assistant-panel {
+  width: 420px;
+  background-color: var(--color-bg-card);
+  border-left: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  z-index: 5;
+}
+
+@media (max-width: 1200px) {
+  .ai-assistant-panel {
+    width: 100%;
+    height: 400px;
+    border-left: none;
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+.ai-panel-header {
+  height: 44px;
+  background-color: rgba(79, 70, 229, 0.06);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ai-quick-actions-bar {
+  padding: 0.5rem 0.75rem;
+  background-color: rgba(0,0,0,0.02);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.ai-chat-viewport {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background-color: var(--color-bg-main);
+}
+
+.ai-chat-input-bar {
+  padding: 0.75rem;
+  background-color: var(--color-bg-card);
+  border-top: 1px solid var(--color-border);
+}
+
+.ai-message {
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.ai-formatted-content pre {
+  margin-bottom: 0.5rem;
+}
+
+/* Code History & AI History Tables */
+.code-history-table {
+  font-size: 0.875rem;
+}
+
+.code-snippet-preview {
+  max-width: 320px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+/* ─── Task 6: Smart Offline Compiler Diagnostics & Monaco Line Highlighting ─ */
+.monaco-error-line-highlight {
+  background: rgba(239, 68, 68, 0.18) !important;
+  border-left: 3px solid #ef4444 !important;
+}
+
+.monaco-error-glyph-margin {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ef4444'%3E%3Cpath d='M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z'/%3E%3Cpath d='M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0zM7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z'/%3E%3C/svg%3E") no-repeat center center;
+  background-size: 14px 14px;
+}
+
+.compiler-diagnostics-panel {
+  border-left: 4px solid #ef4444 !important;
+  transition: all 0.2s ease-in-out;
+  background-color: var(--color-bg-card) !important;
+  color: var(--color-text-main);
+}
+
+/* ─────────────────────────────────────────────────────────────────── */
+/* NEW SKETCH-BASED COMPILER WORKSPACE LAYOUT                         */
+/* ─────────────────────────────────────────────────────────────────── */
+
+/* Top row: Compiler (left) + Output (right) side-by-side */
+.cw-top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  min-height: 380px;
+}
+
+@media (max-width: 900px) {
+  .cw-top-row {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+}
+
+/* Shared panel base */
+.cw-compiler-panel,
+.cw-output-panel {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--color-border, #dee2e6);
+  min-height: 360px;
+}
+
+/* Panel headers */
+.cw-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid var(--color-border, #dee2e6);
+  flex-shrink: 0;
+}
+
+.cw-output-panel .cw-panel-header {
+  background-color: #252526;
+  border-bottom: 1px solid #333;
+}
+
+/* Monaco Editor wrapper - fills the left panel */
+.cw-editor-wrapper {
+  flex: 1;
+  min-height: 280px;
+  width: 100%;
+}
+
+/* Stdin row at bottom of compiler panel */
+.cw-stdin-row {
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0.75rem;
+  background-color: #f8f9fa;
+  border-top: 1px solid var(--color-border, #dee2e6);
+  flex-shrink: 0;
+}
+
+/* Output terminal body */
+.cw-output-terminal {
+  flex: 1;
+  background-color: #1e1e1e;
+  overflow-y: auto;
+  font-family: "Consolas", "Courier New", monospace;
+  color: #4ec9b0;
+}
+
+/* ─────────────────────────────────────────────────────────────────── */
+/* AI DEBUG PANEL (bottom, full-width) - Sketch Layout                 */
+/* ─────────────────────────────────────────────────────────────────── */
+
+.cw-ai-debug-section {
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: var(--color-bg-card, #fff);
+}
+
+.cw-ai-loading {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background-color: #e8f4fd;
+  border-bottom: 1px solid #bee3f8;
+}
+
+/* AI Debug result card inner layout: suggestion (left) + corrected code (right) */
+.cw-ai-result-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  min-height: 160px;
+}
+
+@media (max-width: 768px) {
+  .cw-ai-result-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left cell: AI suggestion text */
+.cw-ai-suggestion {
+  padding: 1rem;
+  border-right: 1px solid #dee2e6;
+  background-color: #fff9f0;
+}
+
+.cw-ai-suggestion-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #6c757d;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.5rem;
+}
+
+.cw-ai-suggestion-text {
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.55;
+  border: 1.5px dashed #ffc107;
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+  background-color: #fffcf0;
+  min-height: 80px;
+}
+
+/* Right cell: corrected code + Apply button */
+.cw-ai-code-cell {
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1e1e;
+}
+
+.cw-ai-code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.75rem;
+  background-color: #252526;
+  border-bottom: 1px solid #333;
+  flex-shrink: 0;
+}
+
+.cw-ai-code-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.75rem;
+}
+
+.cw-ai-code-body pre {
+  margin: 0;
+  color: #4ec9b0;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* AI Debug section header bar */
+.cw-ai-debug-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background-color: #2d3748;
+  color: #fff;
+  border-bottom: 1px solid #333;
+}

@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node dependencies
+node_modules/
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+database.db
+
+# Dynamic & runtime directories
+uploads/*
+!uploads/.gitkeep
+voice/*
+!voice/.gitkeep
+voice_embeddings/*
+!voice_embeddings/.gitkeep
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+reports/*
+!reports/.gitkeep
+scratch/
+static/uploads/*
+!static/uploads/.gitkeep
+static/voice/*
+!static/voice/.gitkeep
+
+# Models directory (large binary files)
+models/*
+!models/.gitkeep
+
+# Environment variables
+.env
+.env.local
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

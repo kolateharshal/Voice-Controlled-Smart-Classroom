@@ -1,0 +1,19 @@
+{
+  "name": "voice-controlled-smart-classroom",
+  "version": "1.0.0",
+  "description": "An AI-powered, voice-interactive educational workspace integrating biometrics, offline speech commands, multi-language compilation, Gemini AI assistance, interactive smart whiteboard, and session analytics.",
+  "main": "index.js",
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
+    "@vitejs/plugin-react": "^6.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^8.3.0"
+  }
+}

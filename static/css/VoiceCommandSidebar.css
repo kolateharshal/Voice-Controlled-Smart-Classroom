@@ -1,0 +1,391 @@
+/**
+ * VoiceCommandSidebar.css (Static Web Build)
+ * Styling for the Voice Command Reference Sidebar.
+ */
+
+:root {
+  --vcs-bg: #ffffff;
+  --vcs-bg-header: #f8fafc;
+  --vcs-border: #e2e8f0;
+  --vcs-text-main: #0f172a;
+  --vcs-text-muted: #64748b;
+  --vcs-primary: #3b82f6;
+  --vcs-primary-hover: #2563eb;
+  --vcs-card-bg: #f8fafc;
+  --vcs-card-border: #e2e8f0;
+  --vcs-card-hover: #f1f5f9;
+  --vcs-intent-badge-bg: #e0e7ff;
+  --vcs-intent-badge-text: #4338ca;
+  --vcs-highlight-bg: #fef08a;
+  --vcs-highlight-text: #854d0e;
+  --vcs-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --vcs-drawer-width: 400px;
+}
+
+[data-theme="dark"] {
+  --vcs-bg: #0f172a;
+  --vcs-bg-header: #1e293b;
+  --vcs-border: #334155;
+  --vcs-text-main: #f8fafc;
+  --vcs-text-muted: #94a3b8;
+  --vcs-primary: #60a5fa;
+  --vcs-primary-hover: #3b82f6;
+  --vcs-card-bg: #1e293b;
+  --vcs-card-border: #334155;
+  --vcs-card-hover: #24344d;
+  --vcs-intent-badge-bg: #312e81;
+  --vcs-intent-badge-text: #c7d2fe;
+  --vcs-highlight-bg: #854d0e;
+  --vcs-highlight-text: #fef08a;
+  --vcs-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+}
+
+.vcs-floating-trigger {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 1040;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.vcs-floating-trigger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 20px -3px rgba(59, 130, 246, 0.5);
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+}
+
+.vcs-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(4px);
+  z-index: 1050;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.vcs-backdrop.vcs-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.vcs-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--vcs-drawer-width);
+  max-width: 90vw;
+  height: 100vh;
+  background: var(--vcs-bg);
+  border-right: 1px solid var(--vcs-border);
+  box-shadow: var(--vcs-shadow);
+  z-index: 1055;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vcs-sidebar.vcs-open {
+  transform: translateX(0);
+}
+
+.vcs-header {
+  padding: 18px 20px;
+  background: var(--vcs-bg-header);
+  border-bottom: 1px solid var(--vcs-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vcs-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--vcs-text-main);
+  margin: 0;
+}
+
+.vcs-close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--vcs-text-muted);
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 8px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vcs-close-btn:hover {
+  color: var(--vcs-text-main);
+  background: var(--vcs-border);
+}
+
+.vcs-search-container {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--vcs-border);
+  background: var(--vcs-bg);
+}
+
+.vcs-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.vcs-search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--vcs-text-muted);
+  font-size: 14px;
+}
+
+.vcs-search-input {
+  width: 100%;
+  padding: 9px 36px 9px 34px;
+  border-radius: 8px;
+  border: 1px solid var(--vcs-border);
+  background: var(--vcs-card-bg);
+  color: var(--vcs-text-main);
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.vcs-search-input:focus {
+  border-color: var(--vcs-primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.vcs-search-clear {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: var(--vcs-text-muted);
+  cursor: pointer;
+  font-size: 14px;
+  padding: 2px 6px;
+}
+
+.vcs-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vcs-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.vcs-content::-webkit-scrollbar-thumb {
+  background: var(--vcs-border);
+  border-radius: 4px;
+}
+
+.vcs-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vcs-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: var(--vcs-bg-header);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--vcs-text-muted);
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.2s;
+}
+
+.vcs-section-header:hover {
+  background: var(--vcs-border);
+  color: var(--vcs-text-main);
+}
+
+.vcs-chevron {
+  transition: transform 0.25s ease;
+  font-size: 12px;
+}
+
+.vcs-section.collapsed .vcs-chevron {
+  transform: rotate(-90deg);
+}
+
+.vcs-section.collapsed .vcs-section-body {
+  display: none;
+}
+
+.vcs-section-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 2px;
+}
+
+.vcs-card {
+  position: relative;
+  background: var(--vcs-card-bg);
+  border: 1px solid var(--vcs-card-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.vcs-card:hover {
+  background: var(--vcs-card-hover);
+  border-color: var(--vcs-primary);
+  transform: translateX(2px);
+}
+
+.vcs-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vcs-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--vcs-text-main);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vcs-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vcs-pin-btn {
+  background: none;
+  border: none;
+  color: var(--vcs-text-muted);
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.vcs-pin-btn.active, .vcs-pin-btn:hover {
+  color: #eab308;
+}
+
+.vcs-intent-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  font-family: monospace;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--vcs-intent-badge-bg);
+  color: var(--vcs-intent-badge-text);
+  width: fit-content;
+}
+
+.vcs-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.vcs-example-tag {
+  font-size: 11.5px;
+  background: var(--vcs-border);
+  color: var(--vcs-text-main);
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.vcs-highlight {
+  background: var(--vcs-highlight-bg);
+  color: var(--vcs-highlight-text);
+  padding: 0 2px;
+  border-radius: 2px;
+  font-weight: 700;
+}
+
+.vcs-copy-toast {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #10b981;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  animation: vcsFadeIn 0.2s ease-out;
+}
+
+@keyframes vcsFadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.vcs-empty {
+  text-align: center;
+  padding: 30px 10px;
+  color: var(--vcs-text-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 576px) {
+  :root {
+    --vcs-drawer-width: 100vw;
+  }
+  .vcs-floating-trigger {
+    bottom: 16px;
+    left: 16px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}

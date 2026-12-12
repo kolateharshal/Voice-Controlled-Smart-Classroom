@@ -1,0 +1,199 @@
+{% extends "base.html" %}
+
+{% block title %}Register - Voice-Controlled Smart Classroom{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="auth-wrapper py-5">
+  <div class="container" style="max-width: 1040px;">
+    
+    <div class="auth-split-card row g-0">
+      
+      <!-- Left Column: Project Illustration / Branding -->
+      <div class="col-lg-5 auth-illustration-side p-5 d-flex flex-column justify-content-between text-white position-relative">
+        <div>
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="auth-brand-icon shadow-sm" style="width: 44px; height: 44px;">
+              <i class="bi bi-mic-fill fs-4"></i>
+            </div>
+            <h4 class="fw-bold m-0 text-white" style="letter-spacing: -0.02em;">Smart Classroom</h4>
+          </div>
+          <h3 class="fw-bold mb-3 text-white" style="line-height: 1.25;">AI-Powered Next-Gen Learning Platform</h3>
+          <p class="text-white-50 leading-relaxed mb-4" style="font-size: 0.95rem;">
+            Experience hands-free voice-driven document navigation, digital canvas whiteboard, online code execution, and Gemini AI code debugging.
+          </p>
+        </div>
+
+        <div class="illustration-features d-flex flex-column gap-3 mt-4">
+          <div class="feature-pill-card d-flex align-items-center gap-3">
+            <div class="rounded-circle bg-amber-500 bg-opacity-20 p-2.5 text-warning d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+              <i class="bi bi-shield-lock-fill fs-5"></i>
+            </div>
+            <div>
+              <h6 class="mb-0 fw-semibold text-white">Voice Biometrics</h6>
+              <small class="text-white-50">SpeechBrain MFCC Auth Engine</small>
+            </div>
+          </div>
+          
+          <div class="feature-pill-card d-flex align-items-center gap-3">
+            <div class="rounded-circle bg-info bg-opacity-20 p-2.5 text-info d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+              <i class="bi bi-soundwave fs-5"></i>
+            </div>
+            <div>
+              <h6 class="mb-0 fw-semibold text-white">Speech Recognition</h6>
+              <small class="text-white-50">Offline Vosk Voice Assistant</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 border-top border-white border-opacity-10 fs-7 text-white-50">
+          &copy; 2026 Voice-Controlled Smart Classroom. All rights reserved.
+        </div>
+      </div>
+
+      <!-- Right Column: Registration Form & 3-Sample Voice Enrollment -->
+      <div class="col-lg-7 p-4 p-md-5 bg-card">
+        
+        <div class="d-flex align-items-center justify-content-between mb-4 pb-2 border-bottom border-light">
+          <div>
+            <h3 class="fw-bold mb-1 text-primary-heading" id="regStepTitle">Create Account</h3>
+            <p class="text-secondary small mb-0" id="regStepSubtitle">Fill in your credentials and enroll 3 voice samples</p>
+          </div>
+          <span class="badge bg-primary fs-7 px-3 py-2 rounded-pill font-monospace shadow-sm" id="regWizardBadge">Step 1 of 2</span>
+        </div>
+
+        <form id="registerForm" action="{{ url_for('auth.register') }}" method="POST" enctype="multipart/form-data" novalidate>
+          
+          <!-- STEP 1: Account Credentials -->
+          <div id="regStep1">
+            <div class="mb-3.5">
+              <label for="name" class="form-label fw-semibold small text-secondary">Full Name <span class="text-danger">*</span></label>
+              <div class="input-group auth-input-group">
+                <span class="input-group-text"><i class="bi bi-person-badge-fill"></i></span>
+                <input type="text" class="form-control" id="name" name="name" placeholder="e.g. Dr. Alan Turing" required>
+              </div>
+              <div class="invalid-feedback">Please enter your full name.</div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-3.5">
+                <label for="username" class="form-label fw-semibold small text-secondary">Username <span class="text-danger">*</span></label>
+                <div class="input-group auth-input-group">
+                  <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                  <input type="text" class="form-control" id="username" name="username" placeholder="Choose username" required>
+                </div>
+                <div class="invalid-feedback">Username is required.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3.5">
+                <label for="email" class="form-label fw-semibold small text-secondary">Email Address <span class="text-danger">*</span></label>
+                <div class="input-group auth-input-group">
+                  <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                  <input type="email" class="form-control" id="email" name="email" placeholder="name@domain.com" required>
+                </div>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-3.5">
+                <label for="password" class="form-label fw-semibold small text-secondary">Password <span class="text-danger">*</span></label>
+                <div class="input-group auth-input-group">
+                  <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                  <input type="password" class="form-control" id="password" name="password" placeholder="Min 8 characters" required>
+                </div>
+                <div class="form-text fs-8 text-muted mt-1">Min 8 chars: 1 upper, 1 lower, 1 digit, 1 special char.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3.5">
+                <label for="confirmPassword" class="form-label fw-semibold small text-secondary">Confirm Password <span class="text-danger">*</span></label>
+                <div class="input-group auth-input-group">
+                  <span class="input-group-text"><i class="bi bi-shield-check"></i></span>
+                  <input type="password" class="form-control" id="confirmPassword" name="confirm_password" placeholder="Re-enter password" required>
+                </div>
+                <div id="passwordMismatchError" class="invalid-feedback d-none">Passwords do not match.</div>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="profilePicture" class="form-label fw-semibold small text-secondary">Profile Picture (Optional)</label>
+              <input type="file" class="form-control form-control-custom rounded-3" id="profilePicture" name="profile_picture" accept="image/png, image/jpeg, image/jpg">
+              <div class="form-text text-muted">Allowed formats: JPG, JPEG, PNG (Max 5MB).</div>
+            </div>
+
+            <div class="d-flex gap-2 pt-2">
+              <button type="button" class="btn btn-gradient-primary flex-grow-1 py-2.5 fw-semibold d-flex align-items-center justify-content-center gap-2" id="goToStep2Btn">
+                Next: Voice Enrollment (5 Samples) <i class="bi bi-arrow-right"></i>
+              </button>
+              <a href="{{ url_for('auth.login') }}" class="btn btn-outline-secondary px-4 py-2.5 rounded-3 fw-medium">
+                Cancel
+              </a>
+            </div>
+          </div>
+
+          <!-- STEP 2: 5-Sample Guided Voice Enrollment -->
+          <div id="regStep2" class="d-none">
+            <div class="voice-prompt-card p-3.5 mb-4 rounded-3 text-center position-relative">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-primary px-3 py-1 rounded-pill font-monospace" id="regSampleBadge">Recording 1/5</span>
+                <span class="text-muted small font-monospace" id="regCountdownRing">3–5s each</span>
+              </div>
+              <i class="bi bi-quote fs-3 text-primary opacity-25 d-block mb-1"></i>
+              <h5 class="fw-bold mb-0 text-dark" id="regPromptSentence" style="font-style: italic; font-size: 1.05rem;">
+                "Hello, I am setting up my Smart Classroom voice profile."
+              </h5>
+            </div>
+
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-3">
+              <span class="text-muted small fw-semibold"><i class="bi bi-mic text-primary me-1"></i>Microphone:</span>
+              <select id="regMicSelect" class="form-select form-select-sm sc-mic-device-select rounded-pill px-3 py-1 border-secondary border-opacity-25" style="max-width: 250px; font-size: 0.82rem;" title="Select microphone (AirPods, External Mic, or Inbuilt)">
+                <option value="default">🎙️ System Default</option>
+              </select>
+            </div>
+
+            <div class="text-center my-4">
+              <p class="text-muted small mb-3" id="regVoiceStatusText">
+                Click Record Voice and speak clearly into your microphone (3–5 seconds).
+              </p>
+              <button type="button" class="btn mic-record-btn shadow mb-2" id="regRecordSampleBtn" title="Click to Record Voice">
+                <i class="bi bi-mic-fill fs-2"></i>
+              </button>
+            </div>
+
+            <!-- Progress Badges for Samples 1 to 5 -->
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+              <span class="badge bg-secondary voice-sample-badge" id="sample1Status"><i class="bi bi-circle me-1"></i> Recording 1/5</span>
+              <span class="badge bg-secondary voice-sample-badge" id="sample2Status"><i class="bi bi-circle me-1"></i> Recording 2/5</span>
+              <span class="badge bg-secondary voice-sample-badge" id="sample3Status"><i class="bi bi-circle me-1"></i> Recording 3/5</span>
+              <span class="badge bg-secondary voice-sample-badge" id="sample4Status"><i class="bi bi-circle me-1"></i> Recording 4/5</span>
+              <span class="badge bg-secondary voice-sample-badge" id="sample5Status"><i class="bi bi-circle me-1"></i> Recording 5/5</span>
+            </div>
+
+            <div class="d-flex gap-2 pt-2">
+              <button type="button" class="btn btn-outline-secondary py-2.5 px-4 rounded-3" id="backToStep1Btn">
+                <i class="bi bi-arrow-left me-1"></i> Back
+              </button>
+              <button type="submit" class="btn btn-gradient-primary flex-grow-1 py-2.5 fw-semibold d-flex align-items-center justify-content-center gap-2" id="completeRegistrationBtn">
+                <i class="bi bi-check-circle-fill"></i> Complete Registration
+              </button>
+            </div>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/voice_auth.js') }}"></script>
+<script src="{{ url_for('static', filename='js/register.js') }}"></script>
+{% endblock %}
+

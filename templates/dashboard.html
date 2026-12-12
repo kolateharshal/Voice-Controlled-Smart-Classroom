@@ -1,0 +1,553 @@
+{% extends "base.html" %}
+
+{% block title %}Smart Classroom - Workspace{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/compiler.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/whiteboard.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- ================================================================ -->
+<!-- NAVBAR: Sticky Top Bar                                           -->
+<!-- ================================================================ -->
+<nav class="sc-navbar">
+  <div class="sc-navbar-inner">
+    <!-- Left: Logo -->
+    <a href="{{ url_for('dashboard') }}" class="sc-navbar-brand">
+      <div class="sc-logo-icon"><i class="bi bi-mortarboard-fill"></i></div>
+      <span class="sc-logo-text">Smart Classroom</span>
+    </a>
+
+    <!-- Center: Action Buttons -->
+    <div class="sc-navbar-actions">
+      <!-- Microphone Input Selector (AirPods, External Mic, Inbuilt) -->
+      <div class="sc-btn sc-btn-light d-inline-flex align-items-center gap-1.5 px-2 py-1" style="cursor: pointer; flex-shrink: 0;" title="Select active microphone device (AirPods, USB mic, or Inbuilt)">
+        <i class="bi bi-mic-fill text-primary" id="navbarMicIcon"></i>
+        <select id="navbarMicSelect" class="sc-mic-device-select form-select form-select-sm border-0 bg-transparent p-0 pe-3 text-reset" style="font-size: 11px; box-shadow: none; cursor: pointer; max-width: 175px; font-weight: 500;" aria-label="Microphone Device Selector">
+          <option value="default">🎙️ System Default</option>
+        </select>
+      </div>
+
+      <!-- Voice Authentication Toggle Button -->
+      <button type="button" class="sc-btn sc-btn-light voice-auth-toggle-btn d-inline-flex align-items-center gap-2"
+              id="voiceAuthBtnDashboard"
+              title="{{ 'Only authenticated user\'s voice can execute commands.' if session.get('voice_auth_enabled') else 'Voice Commands are available to everyone.' }}"
+              style="cursor: pointer; flex-shrink: 0; white-space: nowrap;">
+        <i class="bi {{ 'bi-shield-check text-success' if session.get('voice_auth_enabled') else 'bi-shield text-secondary' }}" id="voiceAuthIconDashboard"></i>
+        <span>Voice Auth</span>
+        <span class="badge {{ 'bg-success text-white' if session.get('voice_auth_enabled') else 'bg-secondary text-white' }} px-2 py-1 rounded-pill" id="voiceAuthBadgeDashboard" style="font-size: 11px;">
+          <span id="voiceAuthDotDashboard">{{ '🟢' if session.get('voice_auth_enabled') else '⚪' }}</span>
+          <span id="voiceAuthTextDashboard">{{ 'ON' if session.get('voice_auth_enabled') else 'OFF' }}</span>
+        </span>
+        <span class="form-check form-switch m-0 p-0 ms-1 d-inline-flex align-items-center" style="min-height: auto;">
+          <input class="form-check-input voice-auth-switch-input m-0 cursor-pointer" type="checkbox" role="switch" id="voiceAuthSwitch"
+                 {% if session.get('voice_auth_enabled') %}checked{% endif %}
+                 style="cursor: pointer; width: 2.1em; height: 1.2em;"
+                 aria-label="Toggle Voice Authentication Mode">
+        </span>
+      </button>
+    </div>
+
+    <!-- Right: Theme Toggle & User Profile -->
+    <div class="sc-navbar-user">
+      <button class="sc-btn sc-btn-light me-1" id="themeToggleBtn" title="Toggle Dark/Light Mode">
+        <i class="bi bi-moon-stars-fill"></i>
+      </button>
+      <div class="dropdown">
+        <button class="sc-btn sc-btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+          {% if current_user and current_user.get('profile_picture') %}
+            <img src="{{ url_for('static', filename='uploads/profile/' + current_user.get('profile_picture')) }}" class="sc-avatar">
+          {% else %}
+            <i class="bi bi-person-circle"></i>
+          {% endif %}
+          <span class="d-none d-md-inline">{{ current_user.full_name if current_user else session.get('name', 'Profile') }}</span>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end sc-dropdown">
+          <li><a class="dropdown-item" href="{{ url_for('profile') }}"><i class="bi bi-person me-2"></i>Profile & Voice Auth</a></li>
+          <li><a class="dropdown-item" href="{{ url_for('auth.session_page') }}"><i class="bi bi-clock-history me-2"></i>Session History</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item text-danger" href="{{ url_for('auth.logout') }}"><i class="bi bi-box-arrow-right me-2"></i>Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ================================================================ -->
+<!-- LAYOUT: Main Content                                             -->
+<!-- ================================================================ -->
+<div class="sc-layout">
+
+  <!-- Hidden JS Compatibility Elements (preserve all IDs used by JS scripts) -->
+  <div class="d-none" aria-hidden="true">
+    <button id="removeCurrentPresentationBtn"></button>
+    <span id="wbActiveToolText">Pen</span>
+    <div id="dashActivityTimeline"></div>
+    <div id="dashRecentFilesList"></div>
+    <input type="text" id="dashboardGlobalSearchInput">
+    <div id="globalSearchResultsDropdown"><div id="searchResultsContainer"></div></div>
+    <button id="notificationsBtn"></button><span id="notifBadgeDot"></span>
+    <div id="notificationsContainer"></div><button id="markNotificationsReadBtn"></button>
+    <button id="refreshActivityBtn"></button><button id="sidebarToggleBtn"></button>
+    <div id="dashStatTotalSessions">0</div><div id="dashStatPresViewed">0</div>
+    <div id="dashStatProgramsExecuted">0</div><div id="dashStatAIRequests">0</div>
+    <div id="dashStatWbDrawings">0</div><div id="dashStatVoiceCommands">0</div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- MAIN CONTENT AREA                                            -->
+  <!-- ============================================================ -->
+  <main class="sc-main" data-voice-verified="{{ 'true' if session.get('voice_verified') else 'false' }}">
+
+    <!-- ======================================================== -->
+    <!-- ======================================================== -->
+    <!-- SECTION 1: Presentation Viewer                           -->
+    <!-- ======================================================== -->
+    <section class="sc-card" id="presentations-section" data-active-presentation-id="{{ active_presentation_id or '' }}" data-active-pdf-url="{{ active_pdf_url or '' }}">
+      <div class="sc-card-header">
+        <div class="sc-card-title">
+          <i class="bi bi-file-slides-fill text-primary"></i>
+          <h2 class="h5 fw-bold mb-0 sc-section-title">Presentation Viewer</h2>
+        </div>
+      </div>
+
+      <div class="sc-card-body sc-presentation-body">
+        <input type="file" id="presentationDirectFileInput" accept=".pdf,.ppt,.pptx" style="display:none;">
+        <input type="file" id="presentationReplaceFileInput" accept=".pdf,.ppt,.pptx" style="display:none;">
+        
+        <div class="sc-dropzone" id="presentationDropZone">
+          <i class="bi bi-cloud-arrow-up-fill sc-dropzone-icon"></i>
+          <h3 class="fw-bold">Upload Lecture Slides (1-Click)</h3>
+          <p class="text-muted mb-3">Click below to browse or drag & drop. Filename is stored automatically.</p>
+          <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <button class="sc-btn sc-btn-primary" id="uploadPdfBtn" type="button">
+              <i class="bi bi-file-earmark-pdf-fill me-1"></i> Upload PDF
+            </button>
+            <button class="sc-btn sc-btn-outline-primary" id="uploadPptBtn" type="button">
+              <i class="bi bi-file-earmark-slides-fill me-1"></i> Upload PPT
+            </button>
+          </div>
+          
+          <!-- PDF Canvas Viewer Container (Hidden when no PDF loaded) -->
+          <div id="pdfViewerContainer" class="w-100 mt-4 d-none text-center">
+            <div class="d-flex align-items-center justify-content-between mb-2 px-1">
+              <h5 id="presentationViewerTitle" class="fw-bold text-dark m-0 text-truncate"></h5>
+              <span class="badge bg-primary-subtle text-primary border" id="pdfPageStatusBadge">Slide Viewer Active</span>
+            </div>
+            <div id="pdfCanvasWrapper" class="d-inline-block border rounded-3 shadow-sm bg-white p-2" style="max-width:100%; overflow:auto; min-height: 420px;">
+              <canvas id="pdfCanvas"></canvas>
+            </div>
+          </div>
+
+          <div class="row g-3 w-100 mt-3" id="dashboardPresentationsGrid"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- SECTION 2: Compiler & Terminal Output Console             -->
+    <!-- ======================================================== -->
+    <section class="sc-card sc-compiler-card mb-4" id="compiler-section">
+      <div class="sc-card-header d-flex justify-content-between align-items-center mb-3">
+        <div class="sc-card-title d-flex align-items-center gap-2">
+          <i class="bi bi-code-square text-primary fs-4"></i>
+          <h2 class="h5 fw-bold mb-0 sc-section-title">AI Coding Workspace &amp; Compiler</h2>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <select class="form-select form-select-sm fw-semibold" id="languageSelect" style="width: 140px;">
+            <option value="python" selected>Python</option>
+            <option value="cpp">C++</option>
+            <option value="java">Java</option>
+          </select>
+        </div>
+      </div>
+      <!-- NEW LAYOUT: Two panels side-by-side (Compiler | Output) -->
+      <div class="cw-top-row">
+
+        <!-- LEFT PANEL: Compiler Editor -->
+        <div class="cw-compiler-panel">
+          <div class="cw-panel-header">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-terminal text-primary"></i>
+              <span class="fw-bold small">Compiler</span>
+            </div>
+            <div class="d-flex align-items-center gap-1">
+              <button class="btn btn-sm btn-success fw-bold d-flex align-items-center gap-1 shadow-sm" id="runCodeBtn" title="Run Code (Voice: 'run code')">
+                <i class="bi bi-play-fill"></i><span>Run</span>
+              </button>
+              <button class="btn btn-sm btn-outline-secondary" id="editorResetBoilerplateBtn" title="Reset to boilerplate">
+                <i class="bi bi-arrow-counterclockwise"></i>
+              </button>
+              <button class="btn btn-sm btn-outline-primary" id="editorSaveBtn" title="Save Code (Voice: 'save code')">
+                <i class="bi bi-floppy"></i>
+              </button>
+            </div>
+          </div>
+          <!-- Monaco Editor fills the left panel -->
+          <div class="cw-editor-wrapper" id="monacoEditorContainer"></div>
+          <!-- Stdin at bottom of left panel -->
+          <div class="cw-stdin-row">
+            <span class="text-muted small fw-semibold me-2">Input:</span>
+            <input type="text" id="compilerStdinInput" class="form-control form-control-sm" placeholder="Optional stdin...">
+          </div>
+        </div>
+
+        <!-- RIGHT PANEL: Output + AI Debug button -->
+        <div class="cw-output-panel">
+          <div class="cw-panel-header bg-dark text-white">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-terminal-fill text-success"></i>
+              <span class="fw-bold small">Output</span>
+              <span class="badge bg-secondary small" id="compilerStatusBadge">Ready</span>
+            </div>
+            <div class="d-flex align-items-center gap-1">
+              <span class="badge bg-secondary small" id="outputTimeBadge">0.00s</span>
+              <span class="badge bg-secondary small" id="outputMemoryBadge">0 KB</span>
+              <button class="btn btn-sm btn-danger fw-semibold d-flex align-items-center gap-1 shadow-sm" id="aiDebugBtn" title="Debug using AI (Voice: 'debug code')">
+                <i class="bi bi-robot"></i><span class="d-none d-sm-inline">AI</span>
+              </button>
+              <button class="btn btn-sm btn-outline-light py-0 px-2" id="clearCompilerOutputBtn" title="Clear Output">Clear</button>
+            </div>
+          </div>
+          <!-- Terminal output body -->
+          <div class="cw-output-terminal">
+            <pre class="m-0 p-3 text-light small font-monospace" id="compilerOutputArea" style="white-space: pre-wrap; word-break: break-word; background: transparent; min-height: 100%;">Program output will appear here...</pre>
+            <div class="d-none" id="compilerOutputTerminal"></div>
+          </div>
+        </div>
+      </div><!-- /.cw-top-row -->
+
+      <!-- BOTTOM: AI Debug results panel (hidden until triggered) -->
+      <section class="cw-ai-debug-section mt-3" id="aiInlineDebuggerSection" style="display:none;">
+        <div id="aiInlineLoading" class="cw-ai-loading" style="display:none;">
+          <div class="spinner-border spinner-border-sm text-primary me-2" role="status"></div>
+          <span class="fw-bold text-primary small">Gemini AI is analyzing your code &amp; errors...</span>
+        </div>
+        <div id="aiInlineContent"></div>
+      </section>
+
+      <!-- Hidden helpers for stats sync (must keep all IDs) -->
+      <div class="d-none">
+        <span id="aiDebugStatusBadge"></span>
+        <div id="compilerExecutionTime">0ms</div>
+        <div id="compilerMemoryUsed">0 KB</div>
+        <div id="aiInputPrompt"></div>
+        <div id="aiResponseBox"></div>
+        <button id="aiExplainBtn"></button>
+        <button id="aiOptimizeBtn"></button>
+        <button id="aiComplexityBtn"></button>
+        <button id="aiClearChatBtn"></button>
+        <button id="aiViewHistoryBtn"></button>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- ======================================================== -->
+    <!-- ======================================================== -->
+    <!-- SECTION 3: Interactive Smart Whiteboard                   -->
+    <!-- ======================================================== -->
+    <section class="sc-card sc-whiteboard-card" id="whiteboard-section">
+      <!-- Whiteboard Header -->
+      <div class="sc-wb-header">
+        <div class="sc-wb-title-group">
+          <i class="bi bi-easel-fill text-primary fs-4"></i>
+          <h2 class="sc-wb-title">Interactive Smart Whiteboard</h2>
+        </div>
+      </div>
+
+      <!-- Modern Whiteboard Toolbar -->
+      <div class="sc-wb-toolbar">
+        <!-- Drawing Tools -->
+        <div class="sc-wb-tools-row">
+          <div class="sc-wb-btn-group">
+            <button type="button" class="sc-wb-tool-btn wb-tool-btn active" data-tool="pen" title="Pen (Voice: 'select pen', 'pen mode')">
+              <i class="bi bi-pencil-fill"></i><span>Pen</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn wb-tool-btn" data-tool="marker" title="Marker (Voice: 'marker mode')">
+              <i class="bi bi-pen-fill"></i><span>Marker</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn wb-tool-btn" data-tool="highlighter" title="Highlighter (Voice: 'highlighter mode')">
+              <i class="bi bi-highlighter"></i><span>Highlight</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn wb-tool-btn" data-tool="eraser" title="Eraser (Voice: 'select eraser', 'eraser mode')">
+              <i class="bi bi-eraser-fill"></i><span>Eraser</span>
+            </button>
+          </div>
+
+          <!-- Shapes Dropdown -->
+          <div class="dropdown sc-wb-dropdown">
+            <button class="sc-wb-tool-btn dropdown-toggle" type="button" id="wbShapesBtn" data-bs-toggle="dropdown" aria-expanded="false" title="Shapes (Voice: 'draw rectangle', 'draw circle')">
+              <i class="bi bi-shapes"></i><span>Shapes</span>
+            </button>
+            <ul class="dropdown-menu shadow border-0" aria-labelledby="wbShapesBtn">
+              <li><button class="dropdown-item" type="button" data-shape="rect"><i class="bi bi-square me-2 text-primary"></i>Rectangle (Voice: 'rectangle')</button></li>
+              <li><button class="dropdown-item" type="button" data-shape="circle"><i class="bi bi-circle me-2 text-info"></i>Circle (Voice: 'circle')</button></li>
+              <li><button class="dropdown-item" type="button" data-shape="triangle"><i class="bi bi-triangle me-2 text-warning"></i>Triangle (Voice: 'triangle')</button></li>
+              <li><button class="dropdown-item" type="button" data-shape="line"><i class="bi bi-dash-lg me-2 text-dark"></i>Line (Voice: 'draw line')</button></li>
+              <li><button class="dropdown-item" type="button" data-shape="arrow"><i class="bi bi-arrow-up-right me-2 text-success"></i>Arrow (Voice: 'arrow')</button></li>
+              <li><button class="dropdown-item" type="button" data-shape="diamond"><i class="bi bi-diamond me-2 text-purple"></i>Diamond (Voice: 'diamond')</button></li>
+              <li><button class="dropdown-item" type="button" data-shape="star"><i class="bi bi-star me-2 text-warning"></i>Star</button></li>
+            </ul>
+          </div>
+
+          <!-- Text Tool -->
+          <div class="sc-wb-btn-group">
+            <button type="button" class="sc-wb-tool-btn wb-tool-btn" data-tool="text" title="Text Tool (Voice: 'text mode', 'add text')">
+              <i class="bi bi-fonts"></i><span>Text</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn wb-tool-btn" data-tool="laser" title="Laser Pointer Tool">
+              <i class="bi bi-broadcast-pin text-danger"></i><span>Laser</span>
+            </button>
+          </div>
+
+          <!-- Shape Fill Toggle -->
+          <button type="button" class="sc-wb-tool-btn" id="wbFillToggleBtn" title="Toggle Shape Fill / Outline">
+            <i class="bi bi-square"></i><span>Outline</span>
+          </button>
+        </div>
+
+        <!-- Color Palette & Stroke Size -->
+        <div class="sc-wb-tools-row">
+          <div class="sc-wb-colors">
+            <button type="button" class="sc-wb-color-swatch active" data-color="#000000" style="background:#000000;" title="Black (Voice: 'color black')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#ef4444" style="background:#ef4444;" title="Red (Voice: 'color red')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#3b82f6" style="background:#3b82f6;" title="Blue (Voice: 'color blue')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#22c55e" style="background:#22c55e;" title="Green (Voice: 'color green')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#eab308" style="background:#eab308;" title="Yellow (Voice: 'color yellow')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#a855f7" style="background:#a855f7;" title="Purple (Voice: 'color purple')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#f97316" style="background:#f97316;" title="Orange (Voice: 'color orange')"></button>
+            <button type="button" class="sc-wb-color-swatch" data-color="#ffffff" style="background:#ffffff; border:1px solid #cbd5e1;" title="White (Voice: 'color white')"></button>
+            <div class="sc-wb-color-custom" title="Custom Color Picker">
+              <input type="color" id="wbCustomColorInput" value="#000000">
+            </div>
+          </div>
+
+          <!-- Stroke Width Slider -->
+          <div class="sc-wb-size-control" title="Stroke Width (Voice: 'increase brush', 'decrease brush')">
+            <i class="bi bi-border-width"></i>
+            <input type="range" class="sc-wb-size-slider form-range m-0" id="wbStrokeWidthSlider" min="1" max="40" value="4">
+            <span class="sc-wb-size-val" id="wbStrokeWidthVal">4px</span>
+          </div>
+        </div>
+
+        <!-- History & Storage Actions -->
+        <div class="sc-wb-tools-row">
+          <div class="sc-wb-btn-group">
+            <button type="button" class="sc-wb-tool-btn" id="wbUndoBtn" title="Undo (Voice: 'undo')">
+              <i class="bi bi-arrow-counterclockwise"></i><span>Undo</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn" id="wbRedoBtn" title="Redo (Voice: 'redo')">
+              <i class="bi bi-arrow-clockwise"></i><span>Redo</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn text-danger" id="wbClearBtn" title="Clear Canvas (Voice: 'clear whiteboard')">
+              <i class="bi bi-trash-fill"></i><span>Clear</span>
+            </button>
+          </div>
+
+          <!-- Save to Database & Saved Drawings Modal -->
+          <div class="sc-wb-btn-group">
+            <button type="button" class="sc-wb-tool-btn text-primary fw-semibold" id="wbSaveBtn" title="Save to Database (Voice: 'save whiteboard')">
+              <i class="bi bi-cloud-arrow-up-fill"></i><span>Save</span>
+            </button>
+            <button type="button" class="sc-wb-tool-btn" id="wbHistoryBtn" title="Saved Drawings History">
+              <i class="bi bi-folder2-open"></i><span>History</span>
+            </button>
+          </div>
+
+          <!-- Export Dropdown -->
+          <div class="dropdown sc-wb-dropdown">
+            <button class="sc-wb-tool-btn dropdown-toggle" type="button" id="wbExportMenuBtn" data-bs-toggle="dropdown" aria-expanded="false" title="Export Lecture Notes">
+              <i class="bi bi-download"></i><span>Export</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end shadow border-0" aria-labelledby="wbExportMenuBtn">
+              <li><button class="dropdown-item" type="button" id="wbExportPNGBtn"><i class="bi bi-file-type-png me-2 text-primary"></i>Export as PNG Image</button></li>
+              <li><button class="dropdown-item" type="button" id="wbExportPDFBtn"><i class="bi bi-file-earmark-pdf me-2 text-danger"></i>Export as PDF Document</button></li>
+              <li><button class="dropdown-item" type="button" id="wbExportSVGBtn"><i class="bi bi-file-type-svg me-2 text-success"></i>Export as SVG Vector</button></li>
+              <li><button class="dropdown-item" type="button" id="wbExportJSONBtn"><i class="bi bi-filetype-json me-2 text-warning"></i>Export as JSON Data</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Canvas Container -->
+      <div class="sc-wb-canvas-wrapper sc-wb-bg-blank" id="whiteboardWorkspaceWrapper">
+        <canvas id="whiteboardCanvas"></canvas>
+      </div>
+    </section>
+
+
+
+    <!-- Info row cards removed as requested -->
+
+  </main>
+</div>
+
+<!-- ================================================================ -->
+<!-- FLOATING VOICE CONTROL PANEL                                      -->
+<!-- ================================================================ -->
+<div id="voiceControlPanel" class="sc-voice-panel">
+  <div class="sc-voice-panel-header">
+    <span><i class="bi bi-mic-fill me-2"></i>Voice Control</span>
+    <button id="voicePanelCloseBtn" type="button" class="btn-close btn-close-white btn-sm" title="Close Panel"></button>
+  </div>
+  <div class="sc-voice-panel-body">
+    <div id="voicePanelStatus" class="sc-vp-status sc-vp-stopped">⏹️ Stopped</div>
+    <div id="voicePanelMode" class="sc-vp-mode">Mode: Navigation</div>
+    <div id="voicePanelTranscript" class="sc-vp-transcript">—</div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!-- BOTTOM STATUS BAR                                                -->
+<!-- ================================================================ -->
+<footer class="sc-statusbar">
+  <div class="sc-status-items">
+    <div class="sc-status-item" id="topbarVoiceStatusBadge">
+      <span class="sc-status-label">Voice:</span>
+      <span class="sc-badge sc-badge-success"><i class="bi bi-circle-fill sc-pulse"></i> Listening</span>
+    </div>
+    <div class="sc-status-item" id="statusbarVoiceAuthItem">
+      <span class="sc-status-label">Voice Auth:</span>
+      <span class="sc-badge {{ 'sc-badge-success' if session.get('voice_auth_enabled') else 'sc-badge-neutral' }}" id="statusbarVoiceAuthBadge">
+        {{ 'Enabled' if session.get('voice_auth_enabled') else 'Disabled' }}
+      </span>
+    </div>
+    <div class="sc-status-item">
+      <span class="sc-status-label">Compiler:</span>
+      <span class="sc-badge sc-badge-info">Ready</span>
+    </div>
+    <div class="sc-status-item">
+      <span class="sc-status-label">AI:</span>
+      <span class="sc-badge sc-badge-warning">Connected</span>
+    </div>
+    <div class="sc-status-item">
+      <span class="sc-status-label">Session:</span>
+      <span class="sc-badge sc-badge-neutral" id="sessionTimerCounter">Active</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================================================================ -->
+<!-- MODAL: Upload Presentation                                       -->
+<!-- ================================================================ -->
+<div class="modal fade" id="uploadPresentationModal" tabindex="-1" aria-labelledby="uploadPresentationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content sc-modal">
+      <div class="modal-header bg-primary text-white" style="border-radius:14px 14px 0 0;">
+        <h5 class="modal-title fw-bold" id="uploadPresentationModalLabel"><i class="bi bi-cloud-upload me-2"></i>Upload PDF or PPT Presentation</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <form id="uploadPresentationForm" action="{{ url_for('auth.presentation_upload') }}" method="POST" enctype="multipart/form-data">
+        <div class="modal-body p-4">
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Presentation Title</label>
+            <input type="text" class="form-control" name="title" placeholder="e.g. Lecture 1: Python Basics" required style="border-radius:10px;">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Select File (.pdf, .ppt, .pptx)</label>
+            <input type="file" class="form-control" name="file" accept=".pdf,.ppt,.pptx" required style="border-radius:10px;">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-primary"><i class="bi bi-upload me-1"></i>Upload</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Saved Whiteboard Drawings from Database (Root level to prevent backdrop trapping) -->
+<div class="modal fade" id="wbSavedDrawingsModal" tabindex="-1" aria-labelledby="wbSavedDrawingsModalLabel" aria-hidden="true" data-bs-backdrop="true" data-bs-keyboard="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content sc-modal border-0 shadow-lg" style="border-radius: 16px;">
+      <div class="modal-header bg-primary text-white" style="border-radius: 16px 16px 0 0;">
+        <h5 class="modal-title fw-bold" id="wbSavedDrawingsModalLabel">
+          <i class="bi bi-cloud-check-fill me-2"></i>Saved Whiteboard Drawings
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" onclick="if(window.whiteboardApp) window.whiteboardApp.closeHistoryModal()"></button>
+      </div>
+      <div class="modal-body p-4" id="wbSavedDrawingsList">
+        <div class="text-center py-4 text-muted">
+          <div class="spinner-border spinner-border-sm me-2"></div>Loading saved drawings...
+        </div>
+      </div>
+      <div class="modal-footer bg-light" style="border-radius: 0 0 16px 16px;">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal" onclick="if(window.whiteboardApp) window.whiteboardApp.closeHistoryModal()">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- AI Debugger Offcanvas Drawer -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="aiDebugDrawer" aria-labelledby="aiDebugDrawerLabel" style="width: 520px;">
+  <div class="offcanvas-header border-bottom bg-light">
+    <h5 class="offcanvas-title font-weight-bold d-flex align-items-center text-primary" id="aiDebugDrawerLabel">
+      <i class="bi bi-robot fs-4 me-2"></i>AI Code Debugger
+    </h5>
+    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body p-4">
+    <div id="aiDebugLoader" class="text-center py-5 d-none">
+      <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+        <span class="visually-hidden">Analyzing code...</span>
+      </div>
+      <p class="mt-3 text-secondary font-weight-semibold">Gemini AI is analyzing error traceback...</p>
+    </div>
+    <div id="aiDebugContent">
+      <div class="alert alert-info border-info-subtle d-flex align-items-start mb-3" role="alert">
+        <i class="bi bi-info-circle-fill me-2 fs-5 flex-shrink-0"></i>
+        <div>
+          <strong>Voice Trigger:</strong> Say <em>"Fix Code"</em>, <em>"Debug Code"</em>, or click the button in compiler error output to generate AI fixes.
+        </div>
+      </div>
+      <div class="card border mb-3 shadow-sm">
+        <div class="card-header bg-danger-subtle text-danger font-weight-bold d-flex align-items-center">
+          <i class="bi bi-bug-fill me-2"></i>Detected Error Traceback
+        </div>
+        <div class="card-body p-3 bg-light">
+          <pre id="aiDebugErrorText" class="mb-0 text-danger small" style="white-space: pre-wrap; word-break: break-word;">No error reported yet.</pre>
+        </div>
+      </div>
+      <div class="card border mb-3 shadow-sm">
+        <div class="card-header bg-primary-subtle text-primary font-weight-bold d-flex align-items-center">
+          <i class="bi bi-lightbulb-fill me-2"></i>AI Analysis & Fix Explanation
+        </div>
+        <div class="card-body p-3">
+          <div id="aiDebugExplanation" class="small text-secondary">Run compiler to check for code errors.</div>
+        </div>
+      </div>
+      <div class="card border mb-3 shadow-sm">
+        <div class="card-header bg-success-subtle text-success font-weight-bold d-flex justify-content-between align-items-center">
+          <span><i class="bi bi-code-slash me-2"></i>Suggested Code Fix</span>
+          <button class="btn btn-sm btn-success" id="aiApplyFixBtn" onclick="if(window.compilerApp) window.compilerApp.applyAiFix()">
+            <i class="bi bi-check2-circle me-1"></i>Apply to Editor
+          </button>
+        </div>
+        <div class="card-body p-0">
+          <pre id="aiDebugSuggestedCode" class="m-0 p-3 bg-dark text-light small" style="white-space: pre-wrap; overflow-x: auto; max-height: 250px; border-radius: 0 0 4px 4px;">// Suggested fix will appear here...</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="{{ url_for('static', filename='vendor/pdfjs/pdf.min.js') }}"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/loader.min.js"></script>
+<script src="{{ url_for('static', filename='js/whiteboard.js') }}"></script>
+<script src="{{ url_for('static', filename='js/presentation.js') }}"></script>
+<script src="{{ url_for('static', filename='js/compiler.js') }}"></script>
+<script src="{{ url_for('static', filename='js/ai_debug.js') }}"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+<script src="{{ url_for('static', filename='js/coding_assistant.js') }}"></script>
+{# voice.js is loaded globally via base.html for all authenticated users — do NOT load it again here #}
+{% endblock %}

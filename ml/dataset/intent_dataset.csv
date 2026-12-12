@@ -1,0 +1,2197 @@
+text,intent,module
+open dashboard,OPEN_DASHBOARD,dashboard
+go to dashboard,OPEN_DASHBOARD,dashboard
+show dashboard,OPEN_DASHBOARD,dashboard
+navigate to dashboard,OPEN_DASHBOARD,dashboard
+dashboard,OPEN_DASHBOARD,dashboard
+return to dashboard,OPEN_DASHBOARD,dashboard
+back to dashboard,OPEN_DASHBOARD,dashboard
+take me to dashboard,OPEN_DASHBOARD,dashboard
+switch to dashboard,OPEN_DASHBOARD,dashboard
+display dashboard,OPEN_DASHBOARD,dashboard
+please open dashboard,OPEN_DASHBOARD,dashboard
+home dashboard,OPEN_DASHBOARD,dashboard
+go home,OPEN_DASHBOARD,dashboard
+main dashboard,OPEN_DASHBOARD,dashboard
+show home page,OPEN_DASHBOARD,dashboard
+open compiler,OPEN_COMPILER,dashboard
+launch compiler,OPEN_COMPILER,dashboard
+go to compiler,OPEN_COMPILER,dashboard
+compiler,OPEN_COMPILER,dashboard
+coding workspace,OPEN_COMPILER,dashboard
+open code editor,OPEN_COMPILER,dashboard
+start compiler,OPEN_COMPILER,dashboard
+switch to compiler,OPEN_COMPILER,dashboard
+show compiler,OPEN_COMPILER,dashboard
+navigate to compiler,OPEN_COMPILER,dashboard
+take me to compiler,OPEN_COMPILER,dashboard
+bring compiler,OPEN_COMPILER,dashboard
+coding editor,OPEN_COMPILER,dashboard
+move to compiler,OPEN_COMPILER,dashboard
+please open compiler,OPEN_COMPILER,dashboard
+open presentation,OPEN_PRESENTATION,dashboard
+launch presentation,OPEN_PRESENTATION,dashboard
+go to presentation,OPEN_PRESENTATION,dashboard
+presentation,OPEN_PRESENTATION,dashboard
+presentation mode,OPEN_PRESENTATION,dashboard
+start presentation,OPEN_PRESENTATION,dashboard
+show presentation,OPEN_PRESENTATION,dashboard
+switch to presentation,OPEN_PRESENTATION,dashboard
+display presentation,OPEN_PRESENTATION,dashboard
+presentation viewer,OPEN_PRESENTATION,dashboard
+open slides,OPEN_PRESENTATION,dashboard
+go to slides,OPEN_PRESENTATION,dashboard
+slide viewer,OPEN_PRESENTATION,dashboard
+presentation screen,OPEN_PRESENTATION,dashboard
+please open presentation,OPEN_PRESENTATION,dashboard
+open whiteboard,OPEN_WHITEBOARD,dashboard
+launch whiteboard,OPEN_WHITEBOARD,dashboard
+go to whiteboard,OPEN_WHITEBOARD,dashboard
+whiteboard,OPEN_WHITEBOARD,dashboard
+digital whiteboard,OPEN_WHITEBOARD,dashboard
+interactive whiteboard,OPEN_WHITEBOARD,dashboard
+show whiteboard,OPEN_WHITEBOARD,dashboard
+switch to whiteboard,OPEN_WHITEBOARD,dashboard
+open drawing board,OPEN_WHITEBOARD,dashboard
+drawing board,OPEN_WHITEBOARD,dashboard
+start whiteboard,OPEN_WHITEBOARD,dashboard
+display whiteboard,OPEN_WHITEBOARD,dashboard
+move to whiteboard,OPEN_WHITEBOARD,dashboard
+take me to whiteboard,OPEN_WHITEBOARD,dashboard
+please open whiteboard,OPEN_WHITEBOARD,dashboard
+open profile,OPEN_PROFILE,dashboard
+go to profile,OPEN_PROFILE,dashboard
+show profile,OPEN_PROFILE,dashboard
+my profile,OPEN_PROFILE,dashboard
+display profile,OPEN_PROFILE,dashboard
+profile page,OPEN_PROFILE,dashboard
+view profile,OPEN_PROFILE,dashboard
+navigate to profile,OPEN_PROFILE,dashboard
+profile,OPEN_PROFILE,dashboard
+please open profile,OPEN_PROFILE,dashboard
+open settings,OPEN_SETTINGS,dashboard
+go to settings,OPEN_SETTINGS,dashboard
+settings,OPEN_SETTINGS,dashboard
+show settings,OPEN_SETTINGS,dashboard
+system settings,OPEN_SETTINGS,dashboard
+application settings,OPEN_SETTINGS,dashboard
+preferences,OPEN_SETTINGS,dashboard
+display settings,OPEN_SETTINGS,dashboard
+configure settings,OPEN_SETTINGS,dashboard
+open preferences,OPEN_SETTINGS,dashboard
+open session,OPEN_SESSION,dashboard
+go to session,OPEN_SESSION,dashboard
+session view,OPEN_SESSION,dashboard
+open session management,OPEN_SESSION,dashboard
+view session,OPEN_SESSION,dashboard
+logout,LOGOUT,system
+log out,LOGOUT,system
+sign out,LOGOUT,system
+exit account,LOGOUT,system
+close account,LOGOUT,system
+logout now,LOGOUT,system
+please logout,LOGOUT,system
+sign me out,LOGOUT,system
+exit application,LOGOUT,system
+leave account,LOGOUT,system
+login,LOGIN,system
+sign in,LOGIN,system
+log me in,LOGIN,system
+authenticate,LOGIN,system
+authenticate user,LOGIN,system
+verify login,LOGIN,system
+login now,LOGIN,system
+please login,LOGIN,system
+start login,LOGIN,system
+continue login,LOGIN,system
+verify voice,VOICE_AUTH,authentication
+authenticate voice,VOICE_AUTH,authentication
+voice authentication,VOICE_AUTH,authentication
+start voice authentication,VOICE_AUTH,authentication
+verify speaker,VOICE_AUTH,authentication
+speaker verification,VOICE_AUTH,authentication
+authenticate speaker,VOICE_AUTH,authentication
+voice verification,VOICE_AUTH,authentication
+check voice,VOICE_AUTH,authentication
+verify my voice,VOICE_AUTH,authentication
+cancel,CANCEL,system
+cancel operation,CANCEL,system
+stop operation,CANCEL,system
+abort,CANCEL,system
+never mind,CANCEL,system
+ignore,CANCEL,system
+close dialog,CANCEL,system
+dismiss,CANCEL,system
+cancel this,CANCEL,system
+go back,CANCEL,system
+yes,CONFIRM_YES,system
+confirm,CONFIRM_YES,system
+continue,CONFIRM_YES,system
+okay,CONFIRM_YES,system
+ok,CONFIRM_YES,system
+proceed,CONFIRM_YES,system
+do it,CONFIRM_YES,system
+accept,CONFIRM_YES,system
+yes please,CONFIRM_YES,system
+confirmed,CONFIRM_YES,system
+no,CONFIRM_NO,system
+cancel it,CONFIRM_NO,system
+don't continue,CONFIRM_NO,system
+do not proceed,CONFIRM_NO,system
+stop,CONFIRM_NO,system
+reject,CONFIRM_NO,system
+decline,CONFIRM_NO,system
+negative,CONFIRM_NO,system
+not now,CONFIRM_NO,system
+leave it,CONFIRM_NO,system
+dark mode,DARK_MODE,system
+enable dark mode,DARK_MODE,system
+switch to dark theme,DARK_MODE,system
+dark theme,DARK_MODE,system
+turn on dark mode,DARK_MODE,system
+light mode,LIGHT_MODE,system
+enable light mode,LIGHT_MODE,system
+switch to light theme,LIGHT_MODE,system
+light theme,LIGHT_MODE,system
+turn on light mode,LIGHT_MODE,system
+toggle theme,DARK_MODE,system
+help,HELP,system
+show help,HELP,system
+voice commands,HELP,system
+show commands,HELP,system
+open help,HELP,system
+list commands,HELP,system
+refresh page,REFRESH_PAGE,system
+refresh,REFRESH_PAGE,system
+reload page,REFRESH_PAGE,system
+reload screen,REFRESH_PAGE,system
+next slide,NEXT_SLIDE,presentation
+go to next slide,NEXT_SLIDE,presentation
+move to next slide,NEXT_SLIDE,presentation
+advance slide,NEXT_SLIDE,presentation
+next page,NEXT_SLIDE,presentation
+show next slide,NEXT_SLIDE,presentation
+continue presentation,NEXT_SLIDE,presentation
+move ahead,NEXT_SLIDE,presentation
+forward slide,NEXT_SLIDE,presentation
+slide forward,NEXT_SLIDE,presentation
+please next slide,NEXT_SLIDE,presentation
+can you go next,NEXT_SLIDE,presentation
+go forward,NEXT_SLIDE,presentation
+advance presentation,NEXT_SLIDE,presentation
+next,NEXT_SLIDE,presentation
+move ahead please,NEXT_SLIDE,presentation
+continue,NEXT_SLIDE,presentation
+show following slide,NEXT_SLIDE,presentation
+proceed to next slide,NEXT_SLIDE,presentation
+next screen,NEXT_SLIDE,presentation
+previous slide,PREVIOUS_SLIDE,presentation
+go to previous slide,PREVIOUS_SLIDE,presentation
+back slide,PREVIOUS_SLIDE,presentation
+move back,PREVIOUS_SLIDE,presentation
+last slide,PREVIOUS_SLIDE,presentation
+previous page,PREVIOUS_SLIDE,presentation
+move to previous page,PREVIOUS_SLIDE,presentation
+slide backward,PREVIOUS_SLIDE,presentation
+backward slide,PREVIOUS_SLIDE,presentation
+show previous slide,PREVIOUS_SLIDE,presentation
+previous,PREVIOUS_SLIDE,presentation
+back,PREVIOUS_SLIDE,presentation
+return previous slide,PREVIOUS_SLIDE,presentation
+move one slide back,PREVIOUS_SLIDE,presentation
+go back one page,PREVIOUS_SLIDE,presentation
+display previous slide,PREVIOUS_SLIDE,presentation
+show last page,PREVIOUS_SLIDE,presentation
+move backward,PREVIOUS_SLIDE,presentation
+go backward,PREVIOUS_SLIDE,presentation
+first slide,FIRST_SLIDE,presentation
+go to first slide,FIRST_SLIDE,presentation
+start presentation,FIRST_SLIDE,presentation
+go to beginning,FIRST_SLIDE,presentation
+presentation beginning,FIRST_SLIDE,presentation
+slide one,FIRST_SLIDE,presentation
+first page,FIRST_SLIDE,presentation
+return to first slide,FIRST_SLIDE,presentation
+jump to first slide,FIRST_SLIDE,presentation
+restart presentation,FIRST_SLIDE,presentation
+last slide,LAST_SLIDE,presentation
+go to last slide,LAST_SLIDE,presentation
+final slide,LAST_SLIDE,presentation
+presentation end,LAST_SLIDE,presentation
+jump to last slide,LAST_SLIDE,presentation
+last page,LAST_SLIDE,presentation
+end presentation,LAST_SLIDE,presentation
+go to end,LAST_SLIDE,presentation
+move to final slide,LAST_SLIDE,presentation
+display last slide,LAST_SLIDE,presentation
+open pdf,OPEN_PDF,presentation
+load pdf,OPEN_PDF,presentation
+import pdf,OPEN_PDF,presentation
+show pdf,OPEN_PDF,presentation
+display pdf,OPEN_PDF,presentation
+choose pdf,OPEN_PDF,presentation
+browse pdf,OPEN_PDF,presentation
+select pdf,OPEN_PDF,presentation
+open document,OPEN_PDF,presentation
+load presentation pdf,OPEN_PDF,presentation
+upload presentation,OPEN_PDF,presentation
+upload pdf,OPEN_PDF,presentation
+upload ppt,OPEN_PPT,presentation
+open ppt,OPEN_PPT,presentation
+open powerpoint,OPEN_PPT,presentation
+load ppt,OPEN_PPT,presentation
+import ppt,OPEN_PPT,presentation
+display powerpoint,OPEN_PPT,presentation
+select ppt,OPEN_PPT,presentation
+browse ppt,OPEN_PPT,presentation
+presentation file,OPEN_PPT,presentation
+choose powerpoint,OPEN_PPT,presentation
+load powerpoint presentation,OPEN_PPT,presentation
+delete presentation,DELETE_PRESENTATION,presentation
+remove presentation,DELETE_PRESENTATION,presentation
+clear presentation,DELETE_PRESENTATION,presentation
+zoom in,ZOOM_IN,presentation
+increase zoom,ZOOM_IN,presentation
+make bigger,ZOOM_IN,presentation
+enlarge slide,ZOOM_IN,presentation
+magnify slide,ZOOM_IN,presentation
+zoom closer,ZOOM_IN,presentation
+increase size,ZOOM_IN,presentation
+expand view,ZOOM_IN,presentation
+bigger,ZOOM_IN,presentation
+zoom more,ZOOM_IN,presentation
+zoom out,ZOOM_OUT,presentation
+decrease zoom,ZOOM_OUT,presentation
+reduce zoom,ZOOM_OUT,presentation
+make smaller,ZOOM_OUT,presentation
+shrink slide,ZOOM_OUT,presentation
+zoom away,ZOOM_OUT,presentation
+minimize view,ZOOM_OUT,presentation
+decrease size,ZOOM_OUT,presentation
+smaller,ZOOM_OUT,presentation
+zoom less,ZOOM_OUT,presentation
+fit width,FIT_WIDTH,presentation
+fit screen,FIT_WIDTH,presentation
+fit to screen,FIT_WIDTH,presentation
+fit to page,FIT_WIDTH,presentation
+adjust width,FIT_WIDTH,presentation
+fullscreen,FULLSCREEN,presentation
+enter fullscreen,FULLSCREEN,presentation
+presentation fullscreen,FULLSCREEN,presentation
+maximize presentation,FULLSCREEN,presentation
+show fullscreen,FULLSCREEN,presentation
+full screen mode,FULLSCREEN,presentation
+maximize slide,FULLSCREEN,presentation
+display fullscreen,FULLSCREEN,presentation
+fullscreen on,FULLSCREEN,presentation
+expand presentation,FULLSCREEN,presentation
+exit fullscreen,EXIT_FULLSCREEN,presentation
+leave fullscreen,EXIT_FULLSCREEN,presentation
+close fullscreen,EXIT_FULLSCREEN,presentation
+fullscreen off,EXIT_FULLSCREEN,presentation
+restore window,EXIT_FULLSCREEN,presentation
+normal view,EXIT_FULLSCREEN,presentation
+minimize presentation,EXIT_FULLSCREEN,presentation
+exit full screen mode,EXIT_FULLSCREEN,presentation
+back to window,EXIT_FULLSCREEN,presentation
+disable fullscreen,EXIT_FULLSCREEN,presentation
+scroll up,SCROLL_UP,presentation
+move up,SCROLL_UP,presentation
+page up,SCROLL_UP,presentation
+scroll upward,SCROLL_UP,presentation
+go up,SCROLL_UP,presentation
+move page up,SCROLL_UP,presentation
+slide up,SCROLL_UP,presentation
+scroll higher,SCROLL_UP,presentation
+up please,SCROLL_UP,presentation
+move upwards,SCROLL_UP,presentation
+scroll down,SCROLL_DOWN,presentation
+move down,SCROLL_DOWN,presentation
+page down,SCROLL_DOWN,presentation
+scroll downward,SCROLL_DOWN,presentation
+go down,SCROLL_DOWN,presentation
+move page down,SCROLL_DOWN,presentation
+slide down,SCROLL_DOWN,presentation
+scroll lower,SCROLL_DOWN,presentation
+down please,SCROLL_DOWN,presentation
+move downwards,SCROLL_DOWN,presentation
+go to slide one,GOTO_SLIDE,presentation
+go to slide two,GOTO_SLIDE,presentation
+go to slide three,GOTO_SLIDE,presentation
+go to slide four,GOTO_SLIDE,presentation
+go to slide five,GOTO_SLIDE,presentation
+go to slide ten,GOTO_SLIDE,presentation
+jump to slide five,GOTO_SLIDE,presentation
+open slide seven,GOTO_SLIDE,presentation
+move to slide twelve,GOTO_SLIDE,presentation
+display slide twenty,GOTO_SLIDE,presentation
+slide number five,GOTO_SLIDE,presentation
+slide fifteen,GOTO_SLIDE,presentation
+show slide eight,GOTO_SLIDE,presentation
+navigate to slide nine,GOTO_SLIDE,presentation
+switch to slide eleven,GOTO_SLIDE,presentation
+close presentation,CLOSE_PRESENTATION,presentation
+exit presentation,CLOSE_PRESENTATION,presentation
+close slides,CLOSE_PRESENTATION,presentation
+stop presentation,CLOSE_PRESENTATION,presentation
+leave presentation,CLOSE_PRESENTATION,presentation
+end slideshow,CLOSE_PRESENTATION,presentation
+close current presentation,CLOSE_PRESENTATION,presentation
+quit presentation,CLOSE_PRESENTATION,presentation
+presentation off,CLOSE_PRESENTATION,presentation
+run code,RUN_CODE,compiler
+run program,RUN_CODE,compiler
+execute code,RUN_CODE,compiler
+execute program,RUN_CODE,compiler
+compile and run,RUN_CODE,compiler
+start execution,RUN_CODE,compiler
+run,RUN_CODE,compiler
+execute,RUN_CODE,compiler
+please run code,RUN_CODE,compiler
+please execute,RUN_CODE,compiler
+launch program,RUN_CODE,compiler
+start program,RUN_CODE,compiler
+run current file,RUN_CODE,compiler
+execute current file,RUN_CODE,compiler
+begin execution,RUN_CODE,compiler
+start compiler,RUN_CODE,compiler
+run application,RUN_CODE,compiler
+compile execute,RUN_CODE,compiler
+execute source code,RUN_CODE,compiler
+run source,RUN_CODE,compiler
+compile,COMPILE_CODE,compiler
+compile code,COMPILE_CODE,compiler
+compile program,COMPILE_CODE,compiler
+build project,COMPILE_CODE,compiler
+build code,COMPILE_CODE,compiler
+build application,COMPILE_CODE,compiler
+compile current file,COMPILE_CODE,compiler
+build current file,COMPILE_CODE,compiler
+start compilation,COMPILE_CODE,compiler
+compile source,COMPILE_CODE,compiler
+please compile,COMPILE_CODE,compiler
+compile now,COMPILE_CODE,compiler
+recompile code,COMPILE_CODE,compiler
+compile project,COMPILE_CODE,compiler
+check compilation,COMPILE_CODE,compiler
+compile again,COMPILE_CODE,compiler
+recompile,COMPILE_CODE,compiler
+debug code,DEBUG_CODE,compiler
+start debugging,DEBUG_CODE,compiler
+debug program,DEBUG_CODE,compiler
+debug application,DEBUG_CODE,compiler
+begin debug,DEBUG_CODE,compiler
+debug current file,DEBUG_CODE,compiler
+launch debugger,DEBUG_CODE,compiler
+open debugger,DEBUG_CODE,compiler
+debug this program,DEBUG_CODE,compiler
+please debug,DEBUG_CODE,compiler
+run debugger,DEBUG_CODE,compiler
+start debugger,DEBUG_CODE,compiler
+check bugs,DEBUG_CODE,compiler
+debug source,DEBUG_CODE,compiler
+inspect program,DEBUG_CODE,compiler
+ai debug,DEBUG_CODE,compiler
+debug using ai,DEBUG_CODE,compiler
+stop execution,STOP_EXECUTION,compiler
+stop program,STOP_EXECUTION,compiler
+terminate execution,STOP_EXECUTION,compiler
+terminate program,STOP_EXECUTION,compiler
+cancel execution,STOP_EXECUTION,compiler
+stop compiler,STOP_EXECUTION,compiler
+end execution,STOP_EXECUTION,compiler
+halt execution,STOP_EXECUTION,compiler
+abort execution,STOP_EXECUTION,compiler
+kill process,STOP_EXECUTION,compiler
+save,SAVE_FILE,compiler
+save file,SAVE_FILE,compiler
+save code,SAVE_FILE,compiler
+save current file,SAVE_FILE,compiler
+store file,SAVE_FILE,compiler
+write file,SAVE_FILE,compiler
+save changes,SAVE_FILE,compiler
+save project,SAVE_FILE,compiler
+save source,SAVE_FILE,compiler
+save document,SAVE_FILE,compiler
+please save,SAVE_FILE,compiler
+save now,SAVE_FILE,compiler
+store current code,SAVE_FILE,compiler
+save editor,SAVE_FILE,compiler
+save source code,SAVE_FILE,compiler
+save everything,SAVE_FILE,compiler
+new file,NEW_FILE,compiler
+create file,NEW_FILE,compiler
+new source file,NEW_FILE,compiler
+create source file,NEW_FILE,compiler
+new program,NEW_FILE,compiler
+start new file,NEW_FILE,compiler
+open new file,NEW_FILE,compiler
+blank file,NEW_FILE,compiler
+new editor,NEW_FILE,compiler
+create empty file,NEW_FILE,compiler
+open file,OPEN_FILE,compiler
+browse file,OPEN_FILE,compiler
+select file,OPEN_FILE,compiler
+load file,OPEN_FILE,compiler
+import file,OPEN_FILE,compiler
+choose file,OPEN_FILE,compiler
+show file,OPEN_FILE,compiler
+open source file,OPEN_FILE,compiler
+load source,OPEN_FILE,compiler
+display file,OPEN_FILE,compiler
+open code history,OPEN_FILE,compiler
+code history,OPEN_FILE,compiler
+view history,OPEN_FILE,compiler
+show history,OPEN_FILE,compiler
+clear output,CLEAR_OUTPUT,compiler
+clear console,CLEAR_OUTPUT,compiler
+clean output,CLEAR_OUTPUT,compiler
+erase output,CLEAR_OUTPUT,compiler
+empty console,CLEAR_OUTPUT,compiler
+remove output,CLEAR_OUTPUT,compiler
+reset console,CLEAR_OUTPUT,compiler
+clear terminal,CLEAR_OUTPUT,compiler
+clean console,CLEAR_OUTPUT,compiler
+clear execution output,CLEAR_OUTPUT,compiler
+clear code,CLEAR_CODE,compiler
+clear editor,CLEAR_CODE,compiler
+delete all code,CLEAR_CODE,compiler
+erase code,CLEAR_CODE,compiler
+reset editor,CLEAR_CODE,compiler
+python mode,SELECT_PYTHON,compiler
+select python,SELECT_PYTHON,compiler
+switch to python,SELECT_PYTHON,compiler
+python,SELECT_PYTHON,compiler
+change to python,SELECT_PYTHON,compiler
+set language python,SELECT_PYTHON,compiler
+java mode,SELECT_JAVA,compiler
+select java,SELECT_JAVA,compiler
+switch to java,SELECT_JAVA,compiler
+java,SELECT_JAVA,compiler
+change to java,SELECT_JAVA,compiler
+set language java,SELECT_JAVA,compiler
+c plus plus mode,SELECT_CPP,compiler
+cpp mode,SELECT_CPP,compiler
+select c plus plus,SELECT_CPP,compiler
+switch to c plus plus,SELECT_CPP,compiler
+c plus plus,SELECT_CPP,compiler
+cpp,SELECT_CPP,compiler
+select cpp,SELECT_CPP,compiler
+change to c plus plus,SELECT_CPP,compiler
+start dictation,START_DICTATION,compiler
+begin dictation,START_DICTATION,compiler
+enable dictation,START_DICTATION,compiler
+dictation mode,START_DICTATION,compiler
+activate dictation,START_DICTATION,compiler
+turn on dictation,START_DICTATION,compiler
+voice typing,START_DICTATION,compiler
+start voice typing,START_DICTATION,compiler
+begin voice typing,START_DICTATION,compiler
+enable voice typing,START_DICTATION,compiler
+stop dictation,STOP_DICTATION,compiler
+disable dictation,STOP_DICTATION,compiler
+end dictation,STOP_DICTATION,compiler
+exit dictation,STOP_DICTATION,compiler
+turn off dictation,STOP_DICTATION,compiler
+voice typing off,STOP_DICTATION,compiler
+finish dictation,STOP_DICTATION,compiler
+close dictation,STOP_DICTATION,compiler
+disable voice typing,STOP_DICTATION,compiler
+end voice typing,STOP_DICTATION,compiler
+pause dictation,PAUSE_DICTATION,compiler
+hold dictation,PAUSE_DICTATION,compiler
+pause voice typing,PAUSE_DICTATION,compiler
+wait dictation,PAUSE_DICTATION,compiler
+temporarily stop dictation,PAUSE_DICTATION,compiler
+resume dictation,RESUME_DICTATION,compiler
+continue dictation,RESUME_DICTATION,compiler
+resume voice typing,RESUME_DICTATION,compiler
+restart dictation,RESUME_DICTATION,compiler
+continue voice typing,RESUME_DICTATION,compiler
+show output,SHOW_OUTPUT,compiler
+display output,SHOW_OUTPUT,compiler
+open output,SHOW_OUTPUT,compiler
+show console,SHOW_OUTPUT,compiler
+display console,SHOW_OUTPUT,compiler
+open terminal,SHOW_OUTPUT,compiler
+show terminal,SHOW_OUTPUT,compiler
+display execution output,SHOW_OUTPUT,compiler
+hide output,HIDE_OUTPUT,compiler
+close output,HIDE_OUTPUT,compiler
+hide console,HIDE_OUTPUT,compiler
+close console,HIDE_OUTPUT,compiler
+hide terminal,HIDE_OUTPUT,compiler
+close terminal,HIDE_OUTPUT,compiler
+minimize output,HIDE_OUTPUT,compiler
+collapse output,HIDE_OUTPUT,compiler
+show errors,SHOW_ERRORS,compiler
+display errors,SHOW_ERRORS,compiler
+compiler errors,SHOW_ERRORS,compiler
+show diagnostics,SHOW_ERRORS,compiler
+open diagnostics,SHOW_ERRORS,compiler
+view errors,SHOW_ERRORS,compiler
+hide errors,HIDE_DIAGNOSTICS,compiler
+hide diagnostics,HIDE_DIAGNOSTICS,compiler
+close diagnostics,HIDE_DIAGNOSTICS,compiler
+dismiss errors,HIDE_DIAGNOSTICS,compiler
+next error,NEXT_ERROR,compiler
+next diagnostic,NEXT_ERROR,compiler
+go to next error,NEXT_ERROR,compiler
+previous error,PREVIOUS_ERROR,compiler
+prev error,PREVIOUS_ERROR,compiler
+prev diagnostic,PREVIOUS_ERROR,compiler
+go to previous error,PREVIOUS_ERROR,compiler
+go to error,GOTO_ERROR,compiler
+jump to error,GOTO_ERROR,compiler
+jump to error line,GOTO_ERROR,compiler
+highlight error line,GOTO_ERROR,compiler
+explain error,EXPLAIN_ERROR,compiler
+explain diagnostic,EXPLAIN_ERROR,compiler
+why did this error happen,EXPLAIN_ERROR,compiler
+tell me about this error,EXPLAIN_ERROR,compiler
+clear diagnostics,CLEAR_DIAGNOSTICS,compiler
+reset diagnostics,CLEAR_DIAGNOSTICS,compiler
+remove error markers,CLEAR_DIAGNOSTICS,compiler
+explain code,AI_EXPLAIN,compiler
+explain program,AI_EXPLAIN,compiler
+explain this program,AI_EXPLAIN,compiler
+what does this code do,AI_EXPLAIN,compiler
+optimize code,AI_OPTIMIZE,compiler
+optimize program,AI_OPTIMIZE,compiler
+improve performance,AI_OPTIMIZE,compiler
+make code faster,AI_OPTIMIZE,compiler
+analyze complexity,AI_COMPLEXITY,compiler
+complexity analysis,AI_COMPLEXITY,compiler
+time complexity,AI_COMPLEXITY,compiler
+space complexity,AI_COMPLEXITY,compiler
+open ai assistant,AI_OPEN,compiler
+open ai panel,AI_OPEN,compiler
+show ai assistant,AI_OPEN,compiler
+close ai assistant,AI_CLOSE,compiler
+close ai panel,AI_CLOSE,compiler
+hide ai assistant,AI_CLOSE,compiler
+clear ai chat,AI_CLEAR,compiler
+reset ai chat,AI_CLEAR,compiler
+erase ai conversation,AI_CLEAR,compiler
+move left,CURSOR_LEFT,editor
+cursor left,CURSOR_LEFT,editor
+move cursor left,CURSOR_LEFT,editor
+go left,CURSOR_LEFT,editor
+left,CURSOR_LEFT,editor
+one character left,CURSOR_LEFT,editor
+previous character,CURSOR_LEFT,editor
+move caret left,CURSOR_LEFT,editor
+shift left,CURSOR_LEFT,editor
+left arrow,CURSOR_LEFT,editor
+move right,CURSOR_RIGHT,editor
+cursor right,CURSOR_RIGHT,editor
+move cursor right,CURSOR_RIGHT,editor
+go right,CURSOR_RIGHT,editor
+right,CURSOR_RIGHT,editor
+one character right,CURSOR_RIGHT,editor
+next character,CURSOR_RIGHT,editor
+move caret right,CURSOR_RIGHT,editor
+shift right,CURSOR_RIGHT,editor
+right arrow,CURSOR_RIGHT,editor
+move up,CURSOR_UP,editor
+cursor up,CURSOR_UP,editor
+go up,CURSOR_UP,editor
+up,CURSOR_UP,editor
+previous line,CURSOR_UP,editor
+move cursor up,CURSOR_UP,editor
+line up,CURSOR_UP,editor
+caret up,CURSOR_UP,editor
+up arrow,CURSOR_UP,editor
+move one line up,CURSOR_UP,editor
+move down,CURSOR_DOWN,editor
+cursor down,CURSOR_DOWN,editor
+go down,CURSOR_DOWN,editor
+down,CURSOR_DOWN,editor
+next line,CURSOR_DOWN,editor
+move cursor down,CURSOR_DOWN,editor
+line down,CURSOR_DOWN,editor
+caret down,CURSOR_DOWN,editor
+down arrow,CURSOR_DOWN,editor
+move one line down,CURSOR_DOWN,editor
+go to line one,GOTO_LINE,editor
+go to line two,GOTO_LINE,editor
+go to line five,GOTO_LINE,editor
+go to line ten,GOTO_LINE,editor
+go to line twenty,GOTO_LINE,editor
+jump to line fifteen,GOTO_LINE,editor
+move to line thirty,GOTO_LINE,editor
+line forty,GOTO_LINE,editor
+navigate to line fifty,GOTO_LINE,editor
+show line hundred,GOTO_LINE,editor
+select all,SELECT_ALL,editor
+highlight all,SELECT_ALL,editor
+select everything,SELECT_ALL,editor
+highlight everything,SELECT_ALL,editor
+mark all text,SELECT_ALL,editor
+choose all code,SELECT_ALL,editor
+select complete file,SELECT_ALL,editor
+highlight file,SELECT_ALL,editor
+select document,SELECT_ALL,editor
+highlight document,SELECT_ALL,editor
+select all code,SELECT_ALL,editor
+copy,COPY,editor
+copy line,COPY,editor
+copy selection,COPY,editor
+copy code,COPY,editor
+duplicate selection,COPY,editor
+copy current line,COPY,editor
+copy highlighted text,COPY,editor
+copy this,COPY,editor
+copy current code,COPY,editor
+copy text,COPY,editor
+cut,CUT,editor
+cut line,CUT,editor
+cut selection,CUT,editor
+remove and copy,CUT,editor
+cut current line,CUT,editor
+cut highlighted text,CUT,editor
+cut code,CUT,editor
+move selection,CUT,editor
+cut this,CUT,editor
+cut text,CUT,editor
+paste,PASTE,editor
+paste here,PASTE,editor
+insert clipboard,PASTE,editor
+paste code,PASTE,editor
+paste text,PASTE,editor
+paste content,PASTE,editor
+insert copied text,PASTE,editor
+paste current clipboard,PASTE,editor
+paste selection,PASTE,editor
+paste line,PASTE,editor
+paste clipboard,PASTE,editor
+delete line,DELETE_LINE,editor
+remove line,DELETE_LINE,editor
+erase line,DELETE_LINE,editor
+delete current line,DELETE_LINE,editor
+remove current line,DELETE_LINE,editor
+erase current line,DELETE_LINE,editor
+delete this line,DELETE_LINE,editor
+remove this line,DELETE_LINE,editor
+clear line,DELETE_LINE,editor
+delete selected line,DELETE_LINE,editor
+undo,UNDO,editor
+undo last action,UNDO,editor
+reverse last change,UNDO,editor
+undo change,UNDO,editor
+revert last edit,UNDO,editor
+cancel last edit,UNDO,editor
+undo typing,UNDO,editor
+undo operation,UNDO,editor
+step back,UNDO,editor
+redo,REDO,editor
+redo last action,REDO,editor
+repeat change,REDO,editor
+redo typing,REDO,editor
+redo operation,REDO,editor
+restore edit,REDO,editor
+apply again,REDO,editor
+redo last edit,REDO,editor
+forward edit,REDO,editor
+repeat last action,REDO,editor
+find,FIND,editor
+search,FIND,editor
+find text,FIND,editor
+search text,FIND,editor
+find word,FIND,editor
+locate text,FIND,editor
+search code,FIND,editor
+open search,FIND,editor
+find string,FIND,editor
+search keyword,FIND,editor
+find code,FIND,editor
+replace,REPLACE,editor
+replace text,REPLACE,editor
+find and replace,REPLACE,editor
+replace word,REPLACE,editor
+replace string,REPLACE,editor
+modify text,REPLACE,editor
+replace selection,REPLACE,editor
+open replace,REPLACE,editor
+change text,REPLACE,editor
+replace keyword,REPLACE,editor
+replace code,REPLACE,editor
+comment line,COMMENT_LINE,editor
+comment code,COMMENT_LINE,editor
+add comment,COMMENT_LINE,editor
+comment selection,COMMENT_LINE,editor
+insert comment,COMMENT_LINE,editor
+comment current line,COMMENT_LINE,editor
+make comment,COMMENT_LINE,editor
+comment block,COMMENT_LINE,editor
+comment,COMMENT_LINE,editor
+uncomment line,UNCOMMENT_LINE,editor
+remove comment,UNCOMMENT_LINE,editor
+uncomment code,UNCOMMENT_LINE,editor
+delete comment,UNCOMMENT_LINE,editor
+remove line comment,UNCOMMENT_LINE,editor
+uncomment selection,UNCOMMENT_LINE,editor
+uncomment,UNCOMMENT_LINE,editor
+indent,INDENT,editor
+increase indent,INDENT,editor
+indent code,INDENT,editor
+unindent,UNINDENT,editor
+decrease indent,UNINDENT,editor
+unindent code,UNINDENT,editor
+fold,FOLD_CODE,editor
+fold code,FOLD_CODE,editor
+collapse code,FOLD_CODE,editor
+unfold,UNFOLD_CODE,editor
+unfold code,UNFOLD_CODE,editor
+expand code,UNFOLD_CODE,editor
+pen,SELECT_PEN,whiteboard
+select pen,SELECT_PEN,whiteboard
+use pen,SELECT_PEN,whiteboard
+activate pen,SELECT_PEN,whiteboard
+switch to pen,SELECT_PEN,whiteboard
+enable pen,SELECT_PEN,whiteboard
+drawing pen,SELECT_PEN,whiteboard
+pen tool,SELECT_PEN,whiteboard
+choose pen,SELECT_PEN,whiteboard
+start pen,SELECT_PEN,whiteboard
+pen mode,SELECT_PEN,whiteboard
+draw with pen,SELECT_PEN,whiteboard
+brush,SELECT_BRUSH,whiteboard
+select brush,SELECT_BRUSH,whiteboard
+use brush,SELECT_BRUSH,whiteboard
+activate brush,SELECT_BRUSH,whiteboard
+brush tool,SELECT_BRUSH,whiteboard
+switch to brush,SELECT_BRUSH,whiteboard
+painting brush,SELECT_BRUSH,whiteboard
+choose brush,SELECT_BRUSH,whiteboard
+enable brush,SELECT_BRUSH,whiteboard
+start brush,SELECT_BRUSH,whiteboard
+marker,SELECT_BRUSH,whiteboard
+select marker,SELECT_BRUSH,whiteboard
+marker mode,SELECT_BRUSH,whiteboard
+highlighter,SELECT_BRUSH,whiteboard
+select highlighter,SELECT_BRUSH,whiteboard
+highlighter mode,SELECT_BRUSH,whiteboard
+eraser,ERASER,whiteboard
+erase,ERASER,whiteboard
+select eraser,ERASER,whiteboard
+erase drawing,ERASER,whiteboard
+remove drawing,ERASER,whiteboard
+erase object,ERASER,whiteboard
+erase line,ERASER,whiteboard
+activate eraser,ERASER,whiteboard
+switch to eraser,ERASER,whiteboard
+use eraser,ERASER,whiteboard
+eraser mode,ERASER,whiteboard
+draw rectangle,DRAW_RECTANGLE,whiteboard
+rectangle,DRAW_RECTANGLE,whiteboard
+insert rectangle,DRAW_RECTANGLE,whiteboard
+add rectangle,DRAW_RECTANGLE,whiteboard
+rectangle tool,DRAW_RECTANGLE,whiteboard
+make rectangle,DRAW_RECTANGLE,whiteboard
+create rectangle,DRAW_RECTANGLE,whiteboard
+draw box,DRAW_RECTANGLE,whiteboard
+square rectangle,DRAW_RECTANGLE,whiteboard
+place rectangle,DRAW_RECTANGLE,whiteboard
+draw circle,DRAW_CIRCLE,whiteboard
+circle,DRAW_CIRCLE,whiteboard
+insert circle,DRAW_CIRCLE,whiteboard
+add circle,DRAW_CIRCLE,whiteboard
+circle tool,DRAW_CIRCLE,whiteboard
+make circle,DRAW_CIRCLE,whiteboard
+create circle,DRAW_CIRCLE,whiteboard
+place circle,DRAW_CIRCLE,whiteboard
+draw round shape,DRAW_CIRCLE,whiteboard
+new circle,DRAW_CIRCLE,whiteboard
+draw triangle,DRAW_TRIANGLE,whiteboard
+triangle,DRAW_TRIANGLE,whiteboard
+create triangle,DRAW_TRIANGLE,whiteboard
+insert triangle,DRAW_TRIANGLE,whiteboard
+add triangle,DRAW_TRIANGLE,whiteboard
+draw line,DRAW_LINE,whiteboard
+line,DRAW_LINE,whiteboard
+straight line,DRAW_LINE,whiteboard
+insert line,DRAW_LINE,whiteboard
+add line,DRAW_LINE,whiteboard
+line tool,DRAW_LINE,whiteboard
+create line,DRAW_LINE,whiteboard
+make line,DRAW_LINE,whiteboard
+horizontal line,DRAW_LINE,whiteboard
+vertical line,DRAW_LINE,whiteboard
+draw arrow,DRAW_ARROW,whiteboard
+arrow,DRAW_ARROW,whiteboard
+insert arrow,DRAW_ARROW,whiteboard
+arrow tool,DRAW_ARROW,whiteboard
+add arrow,DRAW_ARROW,whiteboard
+create arrow,DRAW_ARROW,whiteboard
+make arrow,DRAW_ARROW,whiteboard
+direction arrow,DRAW_ARROW,whiteboard
+pointer arrow,DRAW_ARROW,whiteboard
+place arrow,DRAW_ARROW,whiteboard
+insert text,INSERT_TEXT,whiteboard
+add text,INSERT_TEXT,whiteboard
+write text,INSERT_TEXT,whiteboard
+text tool,INSERT_TEXT,whiteboard
+create text,INSERT_TEXT,whiteboard
+type text,INSERT_TEXT,whiteboard
+place text,INSERT_TEXT,whiteboard
+text box,INSERT_TEXT,whiteboard
+insert textbox,INSERT_TEXT,whiteboard
+add textbox,INSERT_TEXT,whiteboard
+text mode,INSERT_TEXT,whiteboard
+text,INSERT_TEXT,whiteboard
+change color,CHANGE_COLOR,whiteboard
+set color,CHANGE_COLOR,whiteboard
+choose color,CHANGE_COLOR,whiteboard
+red color,CHANGE_COLOR_RED,whiteboard
+change color to red,CHANGE_COLOR_RED,whiteboard
+select red,CHANGE_COLOR_RED,whiteboard
+color red,CHANGE_COLOR_RED,whiteboard
+blue color,CHANGE_COLOR_BLUE,whiteboard
+change color to blue,CHANGE_COLOR_BLUE,whiteboard
+select blue,CHANGE_COLOR_BLUE,whiteboard
+color blue,CHANGE_COLOR_BLUE,whiteboard
+green color,CHANGE_COLOR_GREEN,whiteboard
+change color to green,CHANGE_COLOR_GREEN,whiteboard
+select green,CHANGE_COLOR_GREEN,whiteboard
+color green,CHANGE_COLOR_GREEN,whiteboard
+black color,CHANGE_COLOR_BLACK,whiteboard
+change color to black,CHANGE_COLOR_BLACK,whiteboard
+select black,CHANGE_COLOR_BLACK,whiteboard
+color black,CHANGE_COLOR_BLACK,whiteboard
+yellow color,CHANGE_COLOR_YELLOW,whiteboard
+change color to yellow,CHANGE_COLOR_YELLOW,whiteboard
+select yellow,CHANGE_COLOR_YELLOW,whiteboard
+purple color,CHANGE_COLOR_PURPLE,whiteboard
+change color to purple,CHANGE_COLOR_PURPLE,whiteboard
+orange color,CHANGE_COLOR_ORANGE,whiteboard
+change color to orange,CHANGE_COLOR_ORANGE,whiteboard
+pink color,CHANGE_COLOR_PINK,whiteboard
+change color to pink,CHANGE_COLOR_PINK,whiteboard
+white color,CHANGE_COLOR_WHITE,whiteboard
+change color to white,CHANGE_COLOR_WHITE,whiteboard
+select white,CHANGE_COLOR_WHITE,whiteboard
+color white,CHANGE_COLOR_WHITE,whiteboard
+increase brush size,BRUSH_SIZE_UP,whiteboard
+brush bigger,BRUSH_SIZE_UP,whiteboard
+larger brush,BRUSH_SIZE_UP,whiteboard
+thicker brush,BRUSH_SIZE_UP,whiteboard
+increase pen size,BRUSH_SIZE_UP,whiteboard
+bigger stroke,BRUSH_SIZE_UP,whiteboard
+thicker line,BRUSH_SIZE_UP,whiteboard
+decrease brush size,BRUSH_SIZE_DOWN,whiteboard
+brush smaller,BRUSH_SIZE_DOWN,whiteboard
+thin brush,BRUSH_SIZE_DOWN,whiteboard
+reduce pen size,BRUSH_SIZE_DOWN,whiteboard
+smaller brush,BRUSH_SIZE_DOWN,whiteboard
+thinner line,BRUSH_SIZE_DOWN,whiteboard
+clear board,CLEAR_BOARD,whiteboard
+clear whiteboard,CLEAR_BOARD,whiteboard
+erase everything,CLEAR_BOARD,whiteboard
+remove all drawings,CLEAR_BOARD,whiteboard
+empty whiteboard,CLEAR_BOARD,whiteboard
+reset whiteboard,CLEAR_BOARD,whiteboard
+delete everything,CLEAR_BOARD,whiteboard
+wipe board,CLEAR_BOARD,whiteboard
+clean board,CLEAR_BOARD,whiteboard
+clear canvas,CLEAR_BOARD,whiteboard
+save board,SAVE_BOARD,whiteboard
+save whiteboard,SAVE_BOARD,whiteboard
+save drawing,SAVE_BOARD,whiteboard
+export board,SAVE_BOARD,whiteboard
+download drawing,SAVE_BOARD,whiteboard
+store board,SAVE_BOARD,whiteboard
+save canvas,SAVE_BOARD,whiteboard
+export whiteboard,SAVE_BOARD,whiteboard
+save image,SAVE_BOARD,whiteboard
+backup board,SAVE_BOARD,whiteboard
+export png,WB_EXPORT_PNG,whiteboard
+download image,WB_EXPORT_PNG,whiteboard
+save as png,WB_EXPORT_PNG,whiteboard
+export pdf,WB_EXPORT_PDF,whiteboard
+save as pdf,WB_EXPORT_PDF,whiteboard
+download pdf,WB_EXPORT_PDF,whiteboard
+reset canvas,WB_RESET_ZOOM,whiteboard
+reset zoom,WB_RESET_ZOOM,whiteboard
+center canvas,WB_RESET_ZOOM,whiteboard
+select object,SELECT_OBJECT,whiteboard
+choose object,SELECT_OBJECT,whiteboard
+select shape,SELECT_OBJECT,whiteboard
+pick object,SELECT_OBJECT,whiteboard
+highlight object,SELECT_OBJECT,whiteboard
+activate object,SELECT_OBJECT,whiteboard
+select drawing,SELECT_OBJECT,whiteboard
+choose drawing,SELECT_OBJECT,whiteboard
+object selection,SELECT_OBJECT,whiteboard
+selection tool,SELECT_OBJECT,whiteboard
+delete object,DELETE_OBJECT,whiteboard
+remove object,DELETE_OBJECT,whiteboard
+erase object,DELETE_OBJECT,whiteboard
+delete shape,DELETE_OBJECT,whiteboard
+remove shape,DELETE_OBJECT,whiteboard
+delete selected object,DELETE_OBJECT,whiteboard
+remove selected object,DELETE_OBJECT,whiteboard
+erase selected object,DELETE_OBJECT,whiteboard
+delete drawing,DELETE_OBJECT,whiteboard
+remove drawing,DELETE_OBJECT,whiteboard
+save session,SAVE_SESSION,session
+save current session,SAVE_SESSION,session
+store session,SAVE_SESSION,session
+persist session,SAVE_SESSION,session
+restore session,RESTORE_SESSION,session
+load session,RESTORE_SESSION,session
+recover session,RESTORE_SESSION,session
+create backup,CREATE_BACKUP,session
+backup data,CREATE_BACKUP,session
+export backup,CREATE_BACKUP,session
+save backup file,CREATE_BACKUP,session
+generate report,GENERATE_REPORT,session
+create pdf report,GENERATE_REPORT,session
+session report,GENERATE_REPORT,session
+download lecture summary,GENERATE_REPORT,session
+hello,UNKNOWN,system
+hi,UNKNOWN,system
+hey,UNKNOWN,system
+good morning,UNKNOWN,system
+good afternoon,UNKNOWN,system
+good evening,UNKNOWN,system
+how are you,UNKNOWN,system
+nice to meet you,UNKNOWN,system
+what's up,UNKNOWN,system
+good day,UNKNOWN,system
+welcome,UNKNOWN,system
+thank you,UNKNOWN,system
+thanks,UNKNOWN,system
+thank you very much,UNKNOWN,system
+okay thanks,UNKNOWN,system
+tell me a joke,UNKNOWN,system
+how is the weather,UNKNOWN,system
+what time is it,UNKNOWN,system
+what is today's date,UNKNOWN,system
+who are you,UNKNOWN,system
+what is your name,UNKNOWN,system
+how old are you,UNKNOWN,system
+where do you live,UNKNOWN,system
+what can you do,UNKNOWN,system
+do you like music,UNKNOWN,system
+how is your day,UNKNOWN,system
+what is happening,UNKNOWN,system
+how are things,UNKNOWN,system
+nice weather today,UNKNOWN,system
+good to see you,UNKNOWN,system
+this is a random sentence,UNKNOWN,system
+the quick brown fox jumps over the lazy dog,UNKNOWN,system
+i like programming,UNKNOWN,system
+my favorite subject is mathematics,UNKNOWN,system
+the classroom is empty,UNKNOWN,system
+students are attending lecture,UNKNOWN,system
+today is a beautiful day,UNKNOWN,system
+i am drinking coffee,UNKNOWN,system
+please pass the notebook,UNKNOWN,system
+everyone is present today,UNKNOWN,system
+the meeting starts tomorrow,UNKNOWN,system
+the project is almost complete,UNKNOWN,system
+this sentence should do nothing,UNKNOWN,system
+nothing should happen now,UNKNOWN,system
+ignore everything i say,UNKNOWN,system
+what is artificial intelligence,UNKNOWN,system
+what is machine learning,UNKNOWN,system
+explain python,UNKNOWN,system
+what is java,UNKNOWN,system
+who invented computers,UNKNOWN,system
+what is cloud computing,UNKNOWN,system
+what is networking,UNKNOWN,system
+who is the president,UNKNOWN,system
+calculate two plus two,UNKNOWN,system
+what is the capital of india,UNKNOWN,system
+banana,UNKNOWN,system
+apple,UNKNOWN,system
+orange,UNKNOWN,system
+television,UNKNOWN,system
+window,UNKNOWN,system
+chair,UNKNOWN,system
+table,UNKNOWN,system
+computer mouse,UNKNOWN,system
+water bottle,UNKNOWN,system
+notebook,UNKNOWN,system
+pencil,UNKNOWN,system
+mobile phone,UNKNOWN,system
+headphones,UNKNOWN,system
+camera,UNKNOWN,system
+keyboard,UNKNOWN,system
+banana elephant computer,UNKNOWN,system
+one two three four five,UNKNOWN,system
+ten twenty thirty,UNKNOWN,system
+hundred thousand,UNKNOWN,system
+nine eight seven six,UNKNOWN,system
+count to ten,UNKNOWN,system
+please help me,UNKNOWN,system
+can you help me,UNKNOWN,system
+i need assistance,UNKNOWN,system
+thank you again,UNKNOWN,system
+have a nice day,UNKNOWN,system
+see you later,UNKNOWN,system
+goodbye,UNKNOWN,system
+take care,UNKNOWN,system
+best wishes,UNKNOWN,system
+have a good evening,UNKNOWN,system
+asdfgh,UNKNOWN,system
+qwerty,UNKNOWN,system
+lorem ipsum,UNKNOWN,system
+random random random,UNKNOWN,system
+blah blah blah,UNKNOWN,system
+xyz xyz xyz,UNKNOWN,system
+noise detected,UNKNOWN,system
+background talking,UNKNOWN,system
+unrecognized speech,UNKNOWN,system
+mumbled words,UNKNOWN,system
+compiler is good,UNKNOWN,system
+presentation was nice,UNKNOWN,system
+whiteboard looks clean,UNKNOWN,system
+dashboard is beautiful,UNKNOWN,system
+next year project,UNKNOWN,system
+previous semester results,UNKNOWN,system
+run very fast,UNKNOWN,system
+save money,UNKNOWN,system
+copy this book,UNKNOWN,system
+draw attention,UNKNOWN,system
+move forward in life,UNKNOWN,system
+erase the past,UNKNOWN,system
+zoom meeting today,UNKNOWN,system
+full screen television,UNKNOWN,system
+open the window,UNKNOWN,system
+open voice commands,OPEN_VOICE_COMMANDS,
+show voice commands,OPEN_VOICE_COMMANDS,
+voice commands,OPEN_VOICE_COMMANDS,
+voice commands sidebar,OPEN_VOICE_COMMANDS,
+open command list,OPEN_VOICE_COMMANDS,
+show command list,OPEN_VOICE_COMMANDS,
+open voice guide,OPEN_VOICE_COMMANDS,
+show voice guide,OPEN_VOICE_COMMANDS,
+open voice reference,OPEN_VOICE_COMMANDS,
+show voice reference,OPEN_VOICE_COMMANDS,
+list voice commands,OPEN_VOICE_COMMANDS,
+display voice commands,OPEN_VOICE_COMMANDS,
+voice command help,OPEN_VOICE_COMMANDS,
+show voice command sidebar,OPEN_VOICE_COMMANDS,
+open the voice commands,OPEN_VOICE_COMMANDS,
+can you open voice commands,OPEN_VOICE_COMMANDS,
+please show voice commands,OPEN_VOICE_COMMANDS,
+open voice shortcut guide,OPEN_VOICE_COMMANDS,
+view voice commands,OPEN_VOICE_COMMANDS,
+bring up voice commands,OPEN_VOICE_COMMANDS,
+toggle voice commands,OPEN_VOICE_COMMANDS,
+voice command sheet,OPEN_VOICE_COMMANDS,
+open speech commands,OPEN_VOICE_COMMANDS,
+show speech commands,OPEN_VOICE_COMMANDS,
+close voice commands,CLOSE_VOICE_COMMANDS,
+hide voice commands,CLOSE_VOICE_COMMANDS,
+dismiss voice commands,CLOSE_VOICE_COMMANDS,
+close voice guide,CLOSE_VOICE_COMMANDS,
+hide voice guide,CLOSE_VOICE_COMMANDS,
+close voice reference,CLOSE_VOICE_COMMANDS,
+hide voice reference,CLOSE_VOICE_COMMANDS,
+close voice sidebar,CLOSE_VOICE_COMMANDS,
+hide voice sidebar,CLOSE_VOICE_COMMANDS,
+exit voice commands,CLOSE_VOICE_COMMANDS,
+close command sheet,CLOSE_VOICE_COMMANDS,
+hide command list,CLOSE_VOICE_COMMANDS,
+close the voice commands,CLOSE_VOICE_COMMANDS,
+please close voice commands,CLOSE_VOICE_COMMANDS,
+dismiss command sidebar,CLOSE_VOICE_COMMANDS,
+shut voice commands,CLOSE_VOICE_COMMANDS,
+close voice reference drawer,CLOSE_VOICE_COMMANDS,
+collapse voice commands,CLOSE_VOICE_COMMANDS,
+hide speech commands,CLOSE_VOICE_COMMANDS,
+close speech commands,CLOSE_VOICE_COMMANDS,
+page up,PAGE_UP,
+scroll page up,PAGE_UP,
+go page up,PAGE_UP,
+move page up,PAGE_UP,
+jump page up,PAGE_UP,
+one page up,PAGE_UP,
+shift page up,PAGE_UP,
+screen up,PAGE_UP,
+scroll one page up,PAGE_UP,
+view page up,PAGE_UP,
+navigate page up,PAGE_UP,
+please page up,PAGE_UP,
+can you page up,PAGE_UP,
+page up once,PAGE_UP,
+page up now,PAGE_UP,
+jump one screen up,PAGE_UP,
+scroll screen up,PAGE_UP,
+move screen up,PAGE_UP,
+go up one page,PAGE_UP,
+up one page,PAGE_UP,
+page down,PAGE_DOWN,
+scroll page down,PAGE_DOWN,
+go page down,PAGE_DOWN,
+move page down,PAGE_DOWN,
+jump page down,PAGE_DOWN,
+one page down,PAGE_DOWN,
+shift page down,PAGE_DOWN,
+screen down,PAGE_DOWN,
+scroll one page down,PAGE_DOWN,
+view page down,PAGE_DOWN,
+navigate page down,PAGE_DOWN,
+please page down,PAGE_DOWN,
+can you page down,PAGE_DOWN,
+page down once,PAGE_DOWN,
+page down now,PAGE_DOWN,
+jump one screen down,PAGE_DOWN,
+scroll screen down,PAGE_DOWN,
+move screen down,PAGE_DOWN,
+go down one page,PAGE_DOWN,
+down one page,PAGE_DOWN,
+window minimize,WINDOW_MINIMIZE,
+minimize window,WINDOW_MINIMIZE,
+minimize,WINDOW_MINIMIZE,
+restore window,WINDOW_MINIMIZE,
+exit fullscreen mode,WINDOW_MINIMIZE,
+unmaximize window,WINDOW_MINIMIZE,
+shrink window,WINDOW_MINIMIZE,
+leave fullscreen,WINDOW_MINIMIZE,
+normal window,WINDOW_MINIMIZE,
+standard screen,WINDOW_MINIMIZE,
+minimize the screen,WINDOW_MINIMIZE,
+minimize display,WINDOW_MINIMIZE,
+please minimize window,WINDOW_MINIMIZE,
+can you minimize window,WINDOW_MINIMIZE,
+restore screen size,WINDOW_MINIMIZE,
+exit full screen window,WINDOW_MINIMIZE,
+reduce window,WINDOW_MINIMIZE,
+small window,WINDOW_MINIMIZE,
+downscale window,WINDOW_MINIMIZE,
+minimize view,WINDOW_MINIMIZE,
+window maximize,WINDOW_MAXIMIZE,
+maximize window,WINDOW_MAXIMIZE,
+maximize,WINDOW_MAXIMIZE,
+full screen,WINDOW_MAXIMIZE,
+enter fullscreen,WINDOW_MAXIMIZE,
+expand window,WINDOW_MAXIMIZE,
+fullscreen window,WINDOW_MAXIMIZE,
+full view,WINDOW_MAXIMIZE,
+enlarge window,WINDOW_MAXIMIZE,
+make window big,WINDOW_MAXIMIZE,
+maximize screen,WINDOW_MAXIMIZE,
+maximize display,WINDOW_MAXIMIZE,
+please maximize window,WINDOW_MAXIMIZE,
+can you maximize window,WINDOW_MAXIMIZE,
+go full screen,WINDOW_MAXIMIZE,
+fullscreen mode,WINDOW_MAXIMIZE,
+open full screen,WINDOW_MAXIMIZE,
+scale window full,WINDOW_MAXIMIZE,
+stretch window,WINDOW_MAXIMIZE,
+maximize view,WINDOW_MAXIMIZE,
+close window,CLOSE_WINDOW,
+exit window,CLOSE_WINDOW,
+dismiss window,CLOSE_WINDOW,
+shut window,CLOSE_WINDOW,
+close current window,CLOSE_WINDOW,
+exit this window,CLOSE_WINDOW,
+close screen,CLOSE_WINDOW,
+close active tab,CLOSE_WINDOW,
+close tab,CLOSE_WINDOW,
+close active view,CLOSE_WINDOW,
+please close window,CLOSE_WINDOW,
+can you close window,CLOSE_WINDOW,
+leave this window,CLOSE_WINDOW,
+shut current view,CLOSE_WINDOW,
+close current page,CLOSE_WINDOW,
+exit current screen,CLOSE_WINDOW,
+return home,CLOSE_WINDOW,
+close and return,CLOSE_WINDOW,
+exit page,CLOSE_WINDOW,
+quit window,CLOSE_WINDOW,
+exit module,EXIT_MODULE,
+leave module,EXIT_MODULE,
+exit to dashboard,EXIT_MODULE,
+back to dashboard,EXIT_MODULE,
+quit module,EXIT_MODULE,
+close current module,EXIT_MODULE,
+leave current tool,EXIT_MODULE,
+return to main dashboard,EXIT_MODULE,
+go to main menu,EXIT_MODULE,
+exit tool,EXIT_MODULE,
+close tool,EXIT_MODULE,
+exit workspace,EXIT_MODULE,
+leave workspace,EXIT_MODULE,
+please exit module,EXIT_MODULE,
+can you exit module,EXIT_MODULE,
+back to main menu,EXIT_MODULE,
+close active module,EXIT_MODULE,
+switch to dashboard,EXIT_MODULE,
+navigate to home,EXIT_MODULE,
+exit screen,EXIT_MODULE,
+cursor line start,CURSOR_LINE_START,
+line start,CURSOR_LINE_START,
+start of line,CURSOR_LINE_START,
+go to start of line,CURSOR_LINE_START,
+move to line start,CURSOR_LINE_START,
+beginning of line,CURSOR_LINE_START,
+go to beginning of line,CURSOR_LINE_START,
+move to beginning of line,CURSOR_LINE_START,
+cursor to start of line,CURSOR_LINE_START,
+jump to start of line,CURSOR_LINE_START,
+line beginning,CURSOR_LINE_START,
+first column,CURSOR_LINE_START,
+start of current line,CURSOR_LINE_START,
+jump to line start,CURSOR_LINE_START,
+head of line,CURSOR_LINE_START,
+cursor at line start,CURSOR_LINE_START,
+move cursor to start of line,CURSOR_LINE_START,
+cursor home,CURSOR_LINE_START,
+go to line head,CURSOR_LINE_START,
+line start cursor,CURSOR_LINE_START,
+cursor line end,CURSOR_LINE_END,
+line end,CURSOR_LINE_END,
+end of line,CURSOR_LINE_END,
+go to end of line,CURSOR_LINE_END,
+move to line end,CURSOR_LINE_END,
+jump to end of line,CURSOR_LINE_END,
+cursor to end of line,CURSOR_LINE_END,
+end of current line,CURSOR_LINE_END,
+move to line tail,CURSOR_LINE_END,
+jump to line end,CURSOR_LINE_END,
+tail of line,CURSOR_LINE_END,
+cursor at line end,CURSOR_LINE_END,
+move cursor to end of line,CURSOR_LINE_END,
+cursor to last column,CURSOR_LINE_END,
+go to line end,CURSOR_LINE_END,
+line end cursor,CURSOR_LINE_END,
+jump to line tail,CURSOR_LINE_END,
+line finish,CURSOR_LINE_END,
+end of line position,CURSOR_LINE_END,
+to the end of line,CURSOR_LINE_END,
+cursor top,CURSOR_TOP,
+file top,CURSOR_TOP,
+top of file,CURSOR_TOP,
+go to top of file,CURSOR_TOP,
+move to top of file,CURSOR_TOP,
+start of file,CURSOR_TOP,
+beginning of file,CURSOR_TOP,
+go to start of file,CURSOR_TOP,
+jump to top of file,CURSOR_TOP,
+cursor to start of document,CURSOR_TOP,
+top of document,CURSOR_TOP,
+move cursor to file start,CURSOR_TOP,
+very top of file,CURSOR_TOP,
+jump to file start,CURSOR_TOP,
+first line of file,CURSOR_TOP,
+top of code,CURSOR_TOP,
+go to top of code,CURSOR_TOP,
+start of program,CURSOR_TOP,
+cursor to top,CURSOR_TOP,
+scroll to file start,CURSOR_TOP,
+cursor bottom,CURSOR_BOTTOM,
+file bottom,CURSOR_BOTTOM,
+bottom of file,CURSOR_BOTTOM,
+go to bottom of file,CURSOR_BOTTOM,
+move to bottom of file,CURSOR_BOTTOM,
+end of file,CURSOR_BOTTOM,
+go to end of file,CURSOR_BOTTOM,
+jump to bottom of file,CURSOR_BOTTOM,
+cursor to end of document,CURSOR_BOTTOM,
+bottom of document,CURSOR_BOTTOM,
+move cursor to file end,CURSOR_BOTTOM,
+very bottom of file,CURSOR_BOTTOM,
+jump to file end,CURSOR_BOTTOM,
+last line of file,CURSOR_BOTTOM,
+bottom of code,CURSOR_BOTTOM,
+go to bottom of code,CURSOR_BOTTOM,
+end of program,CURSOR_BOTTOM,
+cursor to bottom,CURSOR_BOTTOM,
+scroll to file end,CURSOR_BOTTOM,
+tail of document,CURSOR_BOTTOM,
+next line,NEXT_LINE,
+cursor next line,NEXT_LINE,
+move to next line,NEXT_LINE,
+go to next line,NEXT_LINE,
+jump to next line,NEXT_LINE,
+down one line,NEXT_LINE,
+move down one line,NEXT_LINE,
+one line down,NEXT_LINE,
+step to next line,NEXT_LINE,
+advance line,NEXT_LINE,
+cursor down line,NEXT_LINE,
+go down a line,NEXT_LINE,
+next row,NEXT_LINE,
+move to line below,NEXT_LINE,
+jump to line below,NEXT_LINE,
+please go to next line,NEXT_LINE,
+can you go to next line,NEXT_LINE,
+cursor to next line,NEXT_LINE,
+shift down one line,NEXT_LINE,
+drop one line,NEXT_LINE,
+prev line,PREV_LINE,
+previous line,PREV_LINE,
+cursor previous line,PREV_LINE,
+move to previous line,PREV_LINE,
+go to previous line,PREV_LINE,
+jump to previous line,PREV_LINE,
+up one line,PREV_LINE,
+move up one line,PREV_LINE,
+one line up,PREV_LINE,
+step to previous line,PREV_LINE,
+cursor up line,PREV_LINE,
+go up a line,PREV_LINE,
+previous row,PREV_LINE,
+move to line above,PREV_LINE,
+jump to line above,PREV_LINE,
+please go to previous line,PREV_LINE,
+can you go to prev line,PREV_LINE,
+cursor to prev line,PREV_LINE,
+shift up one line,PREV_LINE,
+rise one line,PREV_LINE,
+select word,SELECT_WORD,
+select current word,SELECT_WORD,
+highlight word,SELECT_WORD,
+highlight current word,SELECT_WORD,
+select this word,SELECT_WORD,
+choose word,SELECT_WORD,
+mark word,SELECT_WORD,
+select token,SELECT_WORD,
+highlight token,SELECT_WORD,
+select active word,SELECT_WORD,
+grab current word,SELECT_WORD,
+mark current word,SELECT_WORD,
+select the word,SELECT_WORD,
+please select word,SELECT_WORD,
+can you select word,SELECT_WORD,
+select word under cursor,SELECT_WORD,
+highlight active token,SELECT_WORD,
+select focused word,SELECT_WORD,
+word selection,SELECT_WORD,
+select that word,SELECT_WORD,
+select line,SELECT_LINE,
+select current line,SELECT_LINE,
+highlight line,SELECT_LINE,
+highlight current line,SELECT_LINE,
+select this line,SELECT_LINE,
+choose line,SELECT_LINE,
+mark line,SELECT_LINE,
+select active line,SELECT_LINE,
+grab current line,SELECT_LINE,
+mark current line,SELECT_LINE,
+select whole line,SELECT_LINE,
+select entire line,SELECT_LINE,
+highlight entire line,SELECT_LINE,
+select the line,SELECT_LINE,
+please select line,SELECT_LINE,
+can you select line,SELECT_LINE,
+select line under cursor,SELECT_LINE,
+highlight line under cursor,SELECT_LINE,
+line selection,SELECT_LINE,
+select row,SELECT_LINE,
+select prev word,SELECT_PREV_WORD,
+select previous word,SELECT_PREV_WORD,
+select word left,SELECT_PREV_WORD,
+highlight previous word,SELECT_PREV_WORD,
+select earlier word,SELECT_PREV_WORD,
+expand selection word left,SELECT_PREV_WORD,
+select left word,SELECT_PREV_WORD,
+highlight prev word,SELECT_PREV_WORD,
+mark previous word,SELECT_PREV_WORD,
+grab previous word,SELECT_PREV_WORD,
+select word before cursor,SELECT_PREV_WORD,
+select prior word,SELECT_PREV_WORD,
+highlight prior word,SELECT_PREV_WORD,
+please select previous word,SELECT_PREV_WORD,
+can you select prev word,SELECT_PREV_WORD,
+extend selection to previous word,SELECT_PREV_WORD,
+select backward word,SELECT_PREV_WORD,
+highlight word to left,SELECT_PREV_WORD,
+select preceding word,SELECT_PREV_WORD,
+select word behind,SELECT_PREV_WORD,
+select next word,SELECT_NEXT_WORD,
+select word right,SELECT_NEXT_WORD,
+highlight next word,SELECT_NEXT_WORD,
+select following word,SELECT_NEXT_WORD,
+expand selection word right,SELECT_NEXT_WORD,
+select right word,SELECT_NEXT_WORD,
+highlight next word token,SELECT_NEXT_WORD,
+mark next word,SELECT_NEXT_WORD,
+grab next word,SELECT_NEXT_WORD,
+select word after cursor,SELECT_NEXT_WORD,
+select subsequent word,SELECT_NEXT_WORD,
+highlight subsequent word,SELECT_NEXT_WORD,
+please select next word,SELECT_NEXT_WORD,
+can you select next word,SELECT_NEXT_WORD,
+extend selection to next word,SELECT_NEXT_WORD,
+select forward word,SELECT_NEXT_WORD,
+highlight word to right,SELECT_NEXT_WORD,
+select upcoming word,SELECT_NEXT_WORD,
+select word ahead,SELECT_NEXT_WORD,
+select following token,SELECT_NEXT_WORD,
+select paragraph,SELECT_PARAGRAPH,
+highlight paragraph,SELECT_PARAGRAPH,
+select block,SELECT_PARAGRAPH,
+select code block,SELECT_PARAGRAPH,
+highlight code block,SELECT_PARAGRAPH,
+select current block,SELECT_PARAGRAPH,
+select this paragraph,SELECT_PARAGRAPH,
+select section,SELECT_PARAGRAPH,
+highlight section,SELECT_PARAGRAPH,
+mark paragraph,SELECT_PARAGRAPH,
+grab code block,SELECT_PARAGRAPH,
+select current paragraph,SELECT_PARAGRAPH,
+select active block,SELECT_PARAGRAPH,
+highlight active block,SELECT_PARAGRAPH,
+please select paragraph,SELECT_PARAGRAPH,
+can you select block,SELECT_PARAGRAPH,
+select chunk of code,SELECT_PARAGRAPH,
+select paragraph of code,SELECT_PARAGRAPH,
+highlight code section,SELECT_PARAGRAPH,
+select indentation block,SELECT_PARAGRAPH,
+select function,SELECT_FUNCTION,
+select current function,SELECT_FUNCTION,
+highlight function,SELECT_FUNCTION,
+highlight current function,SELECT_FUNCTION,
+select this function,SELECT_FUNCTION,
+select method,SELECT_FUNCTION,
+select current method,SELECT_FUNCTION,
+highlight method,SELECT_FUNCTION,
+select function block,SELECT_FUNCTION,
+select entire function,SELECT_FUNCTION,
+mark function,SELECT_FUNCTION,
+grab function,SELECT_FUNCTION,
+select active function,SELECT_FUNCTION,
+select def block,SELECT_FUNCTION,
+please select function,SELECT_FUNCTION,
+can you select function,SELECT_FUNCTION,
+highlight whole function,SELECT_FUNCTION,
+select whole method,SELECT_FUNCTION,
+select enclosing function,SELECT_FUNCTION,
+function selection,SELECT_FUNCTION,
+select class,SELECT_CLASS,
+select current class,SELECT_CLASS,
+highlight class,SELECT_CLASS,
+highlight current class,SELECT_CLASS,
+select this class,SELECT_CLASS,
+select class block,SELECT_CLASS,
+select entire class,SELECT_CLASS,
+mark class,SELECT_CLASS,
+grab class,SELECT_CLASS,
+select active class,SELECT_CLASS,
+please select class,SELECT_CLASS,
+can you select class,SELECT_CLASS,
+highlight whole class,SELECT_CLASS,
+select enclosing class,SELECT_CLASS,
+class selection,SELECT_CLASS,
+select class definition,SELECT_CLASS,
+highlight class structure,SELECT_CLASS,
+select the class,SELECT_CLASS,
+select complete class,SELECT_CLASS,
+mark whole class,SELECT_CLASS,
+select block,SELECT_BLOCK,
+select current block,SELECT_BLOCK,
+highlight block,SELECT_BLOCK,
+highlight current block,SELECT_BLOCK,
+select code block,SELECT_BLOCK,
+select scope,SELECT_BLOCK,
+select current scope,SELECT_BLOCK,
+highlight scope,SELECT_BLOCK,
+select block scope,SELECT_BLOCK,
+mark block,SELECT_BLOCK,
+grab scope,SELECT_BLOCK,
+select enclosing block,SELECT_BLOCK,
+please select block,SELECT_BLOCK,
+can you select scope,SELECT_BLOCK,
+highlight code scope,SELECT_BLOCK,
+select active scope,SELECT_BLOCK,
+block selection,SELECT_BLOCK,
+select brace block,SELECT_BLOCK,
+select indent block,SELECT_BLOCK,
+highlight enclosing block,SELECT_BLOCK,
+delete word,DELETE_WORD,
+delete current word,DELETE_WORD,
+remove word,DELETE_WORD,
+erase word,DELETE_WORD,
+delete token,DELETE_WORD,
+erase current word,DELETE_WORD,
+remove current word,DELETE_WORD,
+delete word left,DELETE_WORD,
+delete active word,DELETE_WORD,
+kill word,DELETE_WORD,
+cut word,DELETE_WORD,
+delete the word,DELETE_WORD,
+please delete word,DELETE_WORD,
+can you delete word,DELETE_WORD,
+erase active word,DELETE_WORD,
+clear word,DELETE_WORD,
+delete focused word,DELETE_WORD,
+delete backward word,DELETE_WORD,
+wipe word,DELETE_WORD,
+delete previous word,DELETE_WORD,
+delete char,DELETE_CHAR,
+delete character,DELETE_CHAR,
+remove char,DELETE_CHAR,
+remove character,DELETE_CHAR,
+erase character,DELETE_CHAR,
+backspace,DELETE_CHAR,
+delete left,DELETE_CHAR,
+erase letter,DELETE_CHAR,
+delete letter,DELETE_CHAR,
+remove letter,DELETE_CHAR,
+delete single char,DELETE_CHAR,
+delete previous character,DELETE_CHAR,
+erase char,DELETE_CHAR,
+please delete character,DELETE_CHAR,
+can you delete char,DELETE_CHAR,
+delete last character,DELETE_CHAR,
+backspace once,DELETE_CHAR,
+erase last letter,DELETE_CHAR,
+drop char,DELETE_CHAR,
+delete key,DELETE_CHAR,
+delete selection,DELETE_SELECTION,
+remove selection,DELETE_SELECTION,
+erase selection,DELETE_SELECTION,
+clear selection,DELETE_SELECTION,
+delete highlighted,DELETE_SELECTION,
+remove highlighted text,DELETE_SELECTION,
+erase highlighted,DELETE_SELECTION,
+delete selected code,DELETE_SELECTION,
+clear selected text,DELETE_SELECTION,
+wipe selection,DELETE_SELECTION,
+delete marked text,DELETE_SELECTION,
+remove selected region,DELETE_SELECTION,
+erase selected code,DELETE_SELECTION,
+please delete selection,DELETE_SELECTION,
+can you delete selection,DELETE_SELECTION,
+delete active selection,DELETE_SELECTION,
+cut selection without copy,DELETE_SELECTION,
+delete selected lines,DELETE_SELECTION,
+discard selection,DELETE_SELECTION,
+delete highlight,DELETE_SELECTION,
+duplicate line,DUPLICATE_LINE,
+duplicate current line,DUPLICATE_LINE,
+copy line down,DUPLICATE_LINE,
+clone line,DUPLICATE_LINE,
+clone current line,DUPLICATE_LINE,
+duplicate this line,DUPLICATE_LINE,
+repeat line,DUPLICATE_LINE,
+replicate line,DUPLICATE_LINE,
+copy line below,DUPLICATE_LINE,
+double line,DUPLICATE_LINE,
+duplicate row,DUPLICATE_LINE,
+please duplicate line,DUPLICATE_LINE,
+can you duplicate line,DUPLICATE_LINE,
+make copy of line,DUPLICATE_LINE,
+clone active line,DUPLICATE_LINE,
+duplicate code line,DUPLICATE_LINE,
+repeat current line,DUPLICATE_LINE,
+replicate this line,DUPLICATE_LINE,
+duplicate line down,DUPLICATE_LINE,
+copy and paste line,DUPLICATE_LINE,
+duplicate selection,DUPLICATE_SELECTION,
+clone selection,DUPLICATE_SELECTION,
+duplicate selected text,DUPLICATE_SELECTION,
+duplicate highlighted,DUPLICATE_SELECTION,
+repeat selection,DUPLICATE_SELECTION,
+replicate selection,DUPLICATE_SELECTION,
+copy selection below,DUPLICATE_SELECTION,
+clone highlighted text,DUPLICATE_SELECTION,
+duplicate selected code,DUPLICATE_SELECTION,
+please duplicate selection,DUPLICATE_SELECTION,
+can you duplicate selection,DUPLICATE_SELECTION,
+make copy of selection,DUPLICATE_SELECTION,
+replicate selected code,DUPLICATE_SELECTION,
+repeat highlighted block,DUPLICATE_SELECTION,
+duplicate marked code,DUPLICATE_SELECTION,
+clone selected region,DUPLICATE_SELECTION,
+duplicate active selection,DUPLICATE_SELECTION,
+repeat selected code,DUPLICATE_SELECTION,
+duplicate chosen text,DUPLICATE_SELECTION,
+clone selection block,DUPLICATE_SELECTION,
+move line up,MOVE_LINE_UP,
+shift line up,MOVE_LINE_UP,
+swap line up,MOVE_LINE_UP,
+move current line up,MOVE_LINE_UP,
+push line up,MOVE_LINE_UP,
+drag line up,MOVE_LINE_UP,
+reorder line up,MOVE_LINE_UP,
+move row up,MOVE_LINE_UP,
+shift row up,MOVE_LINE_UP,
+move this line up,MOVE_LINE_UP,
+please move line up,MOVE_LINE_UP,
+can you move line up,MOVE_LINE_UP,
+bring line up,MOVE_LINE_UP,
+elevate line,MOVE_LINE_UP,
+move code line up,MOVE_LINE_UP,
+shift active line up,MOVE_LINE_UP,
+transpose line up,MOVE_LINE_UP,
+nudge line up,MOVE_LINE_UP,
+slide line up,MOVE_LINE_UP,
+move line above,MOVE_LINE_UP,
+move line down,MOVE_LINE_DOWN,
+shift line down,MOVE_LINE_DOWN,
+swap line down,MOVE_LINE_DOWN,
+move current line down,MOVE_LINE_DOWN,
+push line down,MOVE_LINE_DOWN,
+drag line down,MOVE_LINE_DOWN,
+reorder line down,MOVE_LINE_DOWN,
+move row down,MOVE_LINE_DOWN,
+shift row down,MOVE_LINE_DOWN,
+move this line down,MOVE_LINE_DOWN,
+please move line down,MOVE_LINE_DOWN,
+can you move line down,MOVE_LINE_DOWN,
+bring line down,MOVE_LINE_DOWN,
+lower line,MOVE_LINE_DOWN,
+move code line down,MOVE_LINE_DOWN,
+shift active line down,MOVE_LINE_DOWN,
+transpose line down,MOVE_LINE_DOWN,
+nudge line down,MOVE_LINE_DOWN,
+slide line down,MOVE_LINE_DOWN,
+move line below,MOVE_LINE_DOWN,
+join lines,JOIN_LINES,
+merge lines,JOIN_LINES,
+combine lines,JOIN_LINES,
+join current line,JOIN_LINES,
+merge with next line,JOIN_LINES,
+join with next line,JOIN_LINES,
+combine with line below,JOIN_LINES,
+unsplit line,JOIN_LINES,
+connect lines,JOIN_LINES,
+concatenate lines,JOIN_LINES,
+please join lines,JOIN_LINES,
+can you join lines,JOIN_LINES,
+join two lines,JOIN_LINES,
+merge current and next line,JOIN_LINES,
+fuse lines,JOIN_LINES,
+bring up line below,JOIN_LINES,
+pull next line up,JOIN_LINES,
+join with line below,JOIN_LINES,
+merge code lines,JOIN_LINES,
+combine code lines,JOIN_LINES,
+split line,SPLIT_LINE,
+break line,SPLIT_LINE,
+divide line,SPLIT_LINE,
+split current line,SPLIT_LINE,
+break line at cursor,SPLIT_LINE,
+split line at cursor,SPLIT_LINE,
+insert newline,SPLIT_LINE,
+press enter,SPLIT_LINE,
+enter line,SPLIT_LINE,
+new line here,SPLIT_LINE,
+please split line,SPLIT_LINE,
+can you split line,SPLIT_LINE,
+cut line in two,SPLIT_LINE,
+divide current line,SPLIT_LINE,
+split code line,SPLIT_LINE,
+break statement,SPLIT_LINE,
+newline at position,SPLIT_LINE,
+separate line,SPLIT_LINE,
+split into two lines,SPLIT_LINE,
+break line in half,SPLIT_LINE,
+format code,FORMAT_CODE,
+format document,FORMAT_CODE,
+prettify code,FORMAT_CODE,
+format file,FORMAT_CODE,
+auto format,FORMAT_CODE,
+auto format code,FORMAT_CODE,
+beautify code,FORMAT_CODE,
+clean code format,FORMAT_CODE,
+format program,FORMAT_CODE,
+format source,FORMAT_CODE,
+reformat code,FORMAT_CODE,
+reformat document,FORMAT_CODE,
+apply code formatting,FORMAT_CODE,
+indent and format,FORMAT_CODE,
+please format code,FORMAT_CODE,
+can you format code,FORMAT_CODE,
+beautify document,FORMAT_CODE,
+lint and format,FORMAT_CODE,
+format python code,FORMAT_CODE,
+structure code,FORMAT_CODE,
+outdent,OUTDENT,
+unindent,OUTDENT,
+decrease indent,OUTDENT,
+reduce indent,OUTDENT,
+shift left,OUTDENT,
+shift code left,OUTDENT,
+remove indentation,OUTDENT,
+decrease indentation,OUTDENT,
+unindent line,OUTDENT,
+outdent line,OUTDENT,
+outdent lines,OUTDENT,
+unindent lines,OUTDENT,
+please outdent,OUTDENT,
+can you outdent,OUTDENT,
+shift indent left,OUTDENT,
+tab left,OUTDENT,
+backtab,OUTDENT,
+dedent,OUTDENT,
+dedent line,OUTDENT,
+dedent code,OUTDENT,
+toggle block comment,TOGGLE_BLOCK_COMMENT,
+block comment,TOGGLE_BLOCK_COMMENT,
+comment block,TOGGLE_BLOCK_COMMENT,
+uncomment block,TOGGLE_BLOCK_COMMENT,
+toggle multi line comment,TOGGLE_BLOCK_COMMENT,
+multi line comment,TOGGLE_BLOCK_COMMENT,
+comment out block,TOGGLE_BLOCK_COMMENT,
+uncomment block code,TOGGLE_BLOCK_COMMENT,
+add block comment,TOGGLE_BLOCK_COMMENT,
+remove block comment,TOGGLE_BLOCK_COMMENT,
+toggle docstring comment,TOGGLE_BLOCK_COMMENT,
+please toggle block comment,TOGGLE_BLOCK_COMMENT,
+can you block comment,TOGGLE_BLOCK_COMMENT,
+toggle chunk comment,TOGGLE_BLOCK_COMMENT,
+comment selection block,TOGGLE_BLOCK_COMMENT,
+switch block comment,TOGGLE_BLOCK_COMMENT,
+apply block comment,TOGGLE_BLOCK_COMMENT,
+wrap in comment block,TOGGLE_BLOCK_COMMENT,
+block comment code,TOGGLE_BLOCK_COMMENT,
+toggle comments,TOGGLE_BLOCK_COMMENT,
+go to definition,GO_TO_DEFINITION,
+jump to definition,GO_TO_DEFINITION,
+find definition,GO_TO_DEFINITION,
+show definition,GO_TO_DEFINITION,
+peek definition,GO_TO_DEFINITION,
+navigate to definition,GO_TO_DEFINITION,
+open definition,GO_TO_DEFINITION,
+go to source definition,GO_TO_DEFINITION,
+jump to declaration definition,GO_TO_DEFINITION,
+trace definition,GO_TO_DEFINITION,
+please go to definition,GO_TO_DEFINITION,
+can you go to definition,GO_TO_DEFINITION,
+inspect definition,GO_TO_DEFINITION,
+view definition,GO_TO_DEFINITION,
+locate definition,GO_TO_DEFINITION,
+find where defined,GO_TO_DEFINITION,
+jump to symbol definition,GO_TO_DEFINITION,
+go to function definition,GO_TO_DEFINITION,
+go to class definition,GO_TO_DEFINITION,
+definition lookup,GO_TO_DEFINITION,
+go to declaration,GO_TO_DECLARATION,
+jump to declaration,GO_TO_DECLARATION,
+find declaration,GO_TO_DECLARATION,
+show declaration,GO_TO_DECLARATION,
+peek declaration,GO_TO_DECLARATION,
+navigate to declaration,GO_TO_DECLARATION,
+open declaration,GO_TO_DECLARATION,
+trace declaration,GO_TO_DECLARATION,
+please go to declaration,GO_TO_DECLARATION,
+can you go to declaration,GO_TO_DECLARATION,
+inspect declaration,GO_TO_DECLARATION,
+view declaration,GO_TO_DECLARATION,
+locate declaration,GO_TO_DECLARATION,
+find where declared,GO_TO_DECLARATION,
+jump to symbol declaration,GO_TO_DECLARATION,
+go to variable declaration,GO_TO_DECLARATION,
+declaration lookup,GO_TO_DECLARATION,
+find declaration site,GO_TO_DECLARATION,
+view declaration source,GO_TO_DECLARATION,
+jump to header declaration,GO_TO_DECLARATION,
+find references,FIND_REFERENCES,
+show references,FIND_REFERENCES,
+find all references,FIND_REFERENCES,
+search references,FIND_REFERENCES,
+list references,FIND_REFERENCES,
+view references,FIND_REFERENCES,
+peek references,FIND_REFERENCES,
+find symbol usages,FIND_REFERENCES,
+where is this used,FIND_REFERENCES,
+show all usages,FIND_REFERENCES,
+find usages,FIND_REFERENCES,
+please find references,FIND_REFERENCES,
+can you find references,FIND_REFERENCES,
+list symbol usages,FIND_REFERENCES,
+search for usages,FIND_REFERENCES,
+find where called,FIND_REFERENCES,
+show call hierarchy,FIND_REFERENCES,
+find all calls,FIND_REFERENCES,
+view all references,FIND_REFERENCES,
+trace references,FIND_REFERENCES,
+find symbol,FIND_SYMBOL,
+search symbol,FIND_SYMBOL,
+go to symbol,FIND_SYMBOL,
+open symbol,FIND_SYMBOL,
+symbol search,FIND_SYMBOL,
+quick outline,FIND_SYMBOL,
+list symbols,FIND_SYMBOL,
+find function in file,FIND_SYMBOL,
+find class in file,FIND_SYMBOL,
+search document symbols,FIND_SYMBOL,
+show symbols,FIND_SYMBOL,
+browse symbols,FIND_SYMBOL,
+please find symbol,FIND_SYMBOL,
+can you find symbol,FIND_SYMBOL,
+symbol palette,FIND_SYMBOL,
+jump to symbol,FIND_SYMBOL,
+find variable in file,FIND_SYMBOL,
+outline symbols,FIND_SYMBOL,
+search workspace symbols,FIND_SYMBOL,
+open symbol picker,FIND_SYMBOL,
+java mod,SELECT_JAVA,
+java moad,SELECT_JAVA,
+java mote,SELECT_JAVA,
+java mood,SELECT_JAVA,
+java model,SELECT_JAVA,
+switch java,SELECT_JAVA,
+choose java,SELECT_JAVA,
+java language,SELECT_JAVA,
+enable java,SELECT_JAVA,
+use java,SELECT_JAVA,
+code in java,SELECT_JAVA,
+java program,SELECT_JAVA,
+java coding mode,SELECT_JAVA,
+set java mode,SELECT_JAVA,
+activate java,SELECT_JAVA,
+java please,SELECT_JAVA,
+can you switch to java,SELECT_JAVA,
+select java language,SELECT_JAVA,
+java compiler mode,SELECT_JAVA,
+java editor,SELECT_JAVA,
+open java,SELECT_JAVA,
+turn on java mode,SELECT_JAVA,
+python mod,SELECT_PYTHON,
+python moad,SELECT_PYTHON,
+python mote,SELECT_PYTHON,
+python mood,SELECT_PYTHON,
+python model,SELECT_PYTHON,
+switch python,SELECT_PYTHON,
+choose python,SELECT_PYTHON,
+python language,SELECT_PYTHON,
+enable python,SELECT_PYTHON,
+use python,SELECT_PYTHON,
+code in python,SELECT_PYTHON,
+python program,SELECT_PYTHON,
+python coding mode,SELECT_PYTHON,
+set python mode,SELECT_PYTHON,
+activate python,SELECT_PYTHON,
+python please,SELECT_PYTHON,
+can you switch to python,SELECT_PYTHON,
+select python language,SELECT_PYTHON,
+python compiler mode,SELECT_PYTHON,
+open python,SELECT_PYTHON,
+turn on python mode,SELECT_PYTHON,
+c plus plus mod,SELECT_CPP,
+c plus plus moad,SELECT_CPP,
+cpp mod,SELECT_CPP,
+cpp moad,SELECT_CPP,
+cpp mote,SELECT_CPP,
+switch cpp,SELECT_CPP,
+c plus plus language,SELECT_CPP,
+cpp language,SELECT_CPP,
+c plus plus please,SELECT_CPP,
+cpp please,SELECT_CPP,
+code in c plus plus,SELECT_CPP,
+code in cpp,SELECT_CPP,
+c mode,SELECT_CPP,
+c mod,SELECT_CPP,
+switch to cpp,SELECT_CPP,
+can you switch to c plus plus,SELECT_CPP,
+activate c plus plus,SELECT_CPP,
+choose cpp,SELECT_CPP,
+set cpp mode,SELECT_CPP,
+full screen,FULLSCREEN,
+open fullscreen,FULLSCREEN,
+make fullscreen,FULLSCREEN,
+fullscreen mode,FULLSCREEN,
+fullscreen mod,FULLSCREEN,
+full screen mod,FULLSCREEN,
+presentation full screen,FULLSCREEN,
+go full screen,FULLSCREEN,
+expand to fullscreen,FULLSCREEN,
+maximize screen,FULLSCREEN,
+fullscreen view,FULLSCREEN,
+enable fullscreen,FULLSCREEN,
+full display,FULLSCREEN,
+please go fullscreen,FULLSCREEN,
+turn on fullscreen,FULLSCREEN,
+exit full screen,EXIT_FULLSCREEN,
+leave full screen,EXIT_FULLSCREEN,
+unfullscreen,EXIT_FULLSCREEN,
+exit presentation fullscreen,EXIT_FULLSCREEN,
+minimize fullscreen,EXIT_FULLSCREEN,
+out of fullscreen,EXIT_FULLSCREEN,
+normal screen,EXIT_FULLSCREEN,
+restore screen,EXIT_FULLSCREEN,
+standard view,EXIT_FULLSCREEN,
+exit full view,EXIT_FULLSCREEN,
+leave fullscreen mode,EXIT_FULLSCREEN,
+turn off fullscreen,EXIT_FULLSCREEN,
+stop fullscreen,EXIT_FULLSCREEN,
+close full screen,EXIT_FULLSCREEN,
+quit fullscreen,EXIT_FULLSCREEN,
+back to normal screen,EXIT_FULLSCREEN,
+scroll down page,SCROLL_DOWN,
+scroll downwards,SCROLL_DOWN,
+scroll down the page,SCROLL_DOWN,
+scroll down view,SCROLL_DOWN,
+page scroll down,SCROLL_DOWN,
+scroll the screen down,SCROLL_DOWN,
+nudge down,SCROLL_DOWN,
+move view down,SCROLL_DOWN,
+scroll down a bit,SCROLL_DOWN,
+scroll page down,SCROLL_DOWN,
+please scroll down,SCROLL_DOWN,
+can you scroll down,SCROLL_DOWN,
+scroll down screen,SCROLL_DOWN,
+drift down,SCROLL_DOWN,
+scroll down please,SCROLL_DOWN,
+page down scroll,SCROLL_DOWN,
+downward scroll,SCROLL_DOWN,
+scroll up page,SCROLL_UP,
+scroll upwards,SCROLL_UP,
+scroll up the page,SCROLL_UP,
+scroll up view,SCROLL_UP,
+page scroll up,SCROLL_UP,
+scroll the screen up,SCROLL_UP,
+nudge up,SCROLL_UP,
+move view up,SCROLL_UP,
+scroll up a bit,SCROLL_UP,
+scroll page up,SCROLL_UP,
+please scroll up,SCROLL_UP,
+can you scroll up,SCROLL_UP,
+scroll up screen,SCROLL_UP,
+drift up,SCROLL_UP,
+scroll up please,SCROLL_UP,
+page up scroll,SCROLL_UP,
+upward scroll,SCROLL_UP,
+new line,SPLIT_LINE,
+enter,SPLIT_LINE,
+insert line,SPLIT_LINE,
+insert new line,SPLIT_LINE,
+add line,SPLIT_LINE,
+add new line,SPLIT_LINE,
+create new line,SPLIT_LINE,
+hit enter,SPLIT_LINE,
+newline here,SPLIT_LINE,
+newline please,SPLIT_LINE,
+enter key,SPLIT_LINE,
+add row,SPLIT_LINE,
+change language to java,SELECT_JAVA,
+switch editor to java,SELECT_JAVA,
+change language to python,SELECT_PYTHON,
+switch editor to python,SELECT_PYTHON,
+python editor,SELECT_PYTHON,
+switch to c++,SELECT_CPP,
+change language to c++,SELECT_CPP,
+change editor to c++,SELECT_CPP,
+switch language to c++,SELECT_CPP,
+select c,SELECT_C,
+c mode,SELECT_C,
+switch to c,SELECT_C,
+c mod,SELECT_C,
+c moad,SELECT_C,
+choose c,SELECT_C,
+c language,SELECT_C,
+enable c,SELECT_C,
+use c,SELECT_C,
+code in c,SELECT_C,
+c program,SELECT_C,
+c coding mode,SELECT_C,
+set c mode,SELECT_C,
+activate c,SELECT_C,
+c please,SELECT_C,
+change language to c,SELECT_C,
+switch editor to c,SELECT_C,
+c editor,SELECT_C,
+open c,SELECT_C,
+turn on c mode,SELECT_C,
+switch to c language,SELECT_C,
+program in c,SELECT_C,
+c code,SELECT_C,
+select c sharp,SELECT_CSHARP,
+select csharp,SELECT_CSHARP,
+c sharp mode,SELECT_CSHARP,
+csharp mode,SELECT_CSHARP,
+switch to c sharp,SELECT_CSHARP,
+switch to csharp,SELECT_CSHARP,
+c sharp mod,SELECT_CSHARP,
+csharp mod,SELECT_CSHARP,
+choose c sharp,SELECT_CSHARP,
+c sharp language,SELECT_CSHARP,
+csharp language,SELECT_CSHARP,
+enable c sharp,SELECT_CSHARP,
+use c sharp,SELECT_CSHARP,
+code in c sharp,SELECT_CSHARP,
+c sharp program,SELECT_CSHARP,
+set c sharp mode,SELECT_CSHARP,
+activate c sharp,SELECT_CSHARP,
+c sharp please,SELECT_CSHARP,
+change language to c sharp,SELECT_CSHARP,
+switch editor to c sharp,SELECT_CSHARP,
+c sharp editor,SELECT_CSHARP,
+turn on c sharp mode,SELECT_CSHARP,
+csharp please,SELECT_CSHARP,
+select javascript,SELECT_JS,
+select js,SELECT_JS,
+javascript mode,SELECT_JS,
+js mode,SELECT_JS,
+switch to javascript,SELECT_JS,
+switch to js,SELECT_JS,
+javascript mod,SELECT_JS,
+js mod,SELECT_JS,
+choose javascript,SELECT_JS,
+javascript language,SELECT_JS,
+js language,SELECT_JS,
+enable javascript,SELECT_JS,
+use javascript,SELECT_JS,
+code in javascript,SELECT_JS,
+javascript program,SELECT_JS,
+set javascript mode,SELECT_JS,
+activate javascript,SELECT_JS,
+javascript please,SELECT_JS,
+change language to javascript,SELECT_JS,
+switch editor to javascript,SELECT_JS,
+javascript editor,SELECT_JS,
+turn on javascript mode,SELECT_JS,
+js please,SELECT_JS,
+select typescript,SELECT_TS,
+select ts,SELECT_TS,
+typescript mode,SELECT_TS,
+ts mode,SELECT_TS,
+switch to typescript,SELECT_TS,
+switch to ts,SELECT_TS,
+typescript mod,SELECT_TS,
+ts mod,SELECT_TS,
+choose typescript,SELECT_TS,
+typescript language,SELECT_TS,
+ts language,SELECT_TS,
+enable typescript,SELECT_TS,
+use typescript,SELECT_TS,
+code in typescript,SELECT_TS,
+typescript program,SELECT_TS,
+set typescript mode,SELECT_TS,
+activate typescript,SELECT_TS,
+typescript please,SELECT_TS,
+change language to typescript,SELECT_TS,
+switch editor to typescript,SELECT_TS,
+typescript editor,SELECT_TS,
+turn on typescript mode,SELECT_TS,
+ts please,SELECT_TS,
+select html,SELECT_HTML,
+html mode,SELECT_HTML,
+switch to html,SELECT_HTML,
+html mod,SELECT_HTML,
+html moad,SELECT_HTML,
+choose html,SELECT_HTML,
+html language,SELECT_HTML,
+enable html,SELECT_HTML,
+use html,SELECT_HTML,
+code in html,SELECT_HTML,
+html markup,SELECT_HTML,
+set html mode,SELECT_HTML,
+activate html,SELECT_HTML,
+html please,SELECT_HTML,
+change language to html,SELECT_HTML,
+switch editor to html,SELECT_HTML,
+html editor,SELECT_HTML,
+open html,SELECT_HTML,
+turn on html mode,SELECT_HTML,
+write html,SELECT_HTML,
+html document,SELECT_HTML,
+select css,SELECT_CSS,
+css mode,SELECT_CSS,
+switch to css,SELECT_CSS,
+css mod,SELECT_CSS,
+css moad,SELECT_CSS,
+choose css,SELECT_CSS,
+css language,SELECT_CSS,
+enable css,SELECT_CSS,
+use css,SELECT_CSS,
+code in css,SELECT_CSS,
+css stylesheet,SELECT_CSS,
+set css mode,SELECT_CSS,
+activate css,SELECT_CSS,
+css please,SELECT_CSS,
+change language to css,SELECT_CSS,
+switch editor to css,SELECT_CSS,
+css editor,SELECT_CSS,
+open css,SELECT_CSS,
+turn on css mode,SELECT_CSS,
+write css,SELECT_CSS,
+css styles,SELECT_CSS,
+select json,SELECT_JSON,
+json mode,SELECT_JSON,
+switch to json,SELECT_JSON,
+json mod,SELECT_JSON,
+json moad,SELECT_JSON,
+choose json,SELECT_JSON,
+json language,SELECT_JSON,
+enable json,SELECT_JSON,
+use json,SELECT_JSON,
+code in json,SELECT_JSON,
+json format,SELECT_JSON,
+set json mode,SELECT_JSON,
+activate json,SELECT_JSON,
+json please,SELECT_JSON,
+change language to json,SELECT_JSON,
+switch editor to json,SELECT_JSON,
+json editor,SELECT_JSON,
+open json,SELECT_JSON,
+turn on json mode,SELECT_JSON,
+write json,SELECT_JSON,
+json data,SELECT_JSON,
+select sql,SELECT_SQL,
+sql mode,SELECT_SQL,
+switch to sql,SELECT_SQL,
+sql mod,SELECT_SQL,
+sql moad,SELECT_SQL,
+choose sql,SELECT_SQL,
+sql language,SELECT_SQL,
+enable sql,SELECT_SQL,
+use sql,SELECT_SQL,
+code in sql,SELECT_SQL,
+sql query,SELECT_SQL,
+set sql mode,SELECT_SQL,
+activate sql,SELECT_SQL,
+sql please,SELECT_SQL,
+change language to sql,SELECT_SQL,
+switch editor to sql,SELECT_SQL,
+sql editor,SELECT_SQL,
+open sql,SELECT_SQL,
+turn on sql mode,SELECT_SQL,
+write sql,SELECT_SQL,
+database sql mode,SELECT_SQL,
+select go,SELECT_GO,
+go mode,SELECT_GO,
+golang mode,SELECT_GO,
+switch to go,SELECT_GO,
+switch to golang,SELECT_GO,
+go mod,SELECT_GO,
+golang mod,SELECT_GO,
+choose go,SELECT_GO,
+go language,SELECT_GO,
+golang language,SELECT_GO,
+enable go,SELECT_GO,
+use go,SELECT_GO,
+code in go,SELECT_GO,
+go program,SELECT_GO,
+set go mode,SELECT_GO,
+activate go,SELECT_GO,
+go please,SELECT_GO,
+change language to go,SELECT_GO,
+switch editor to go,SELECT_GO,
+go editor,SELECT_GO,
+open go,SELECT_GO,
+turn on go mode,SELECT_GO,
+select rust,SELECT_RUST,
+rust mode,SELECT_RUST,
+switch to rust,SELECT_RUST,
+rust mod,SELECT_RUST,
+rust moad,SELECT_RUST,
+choose rust,SELECT_RUST,
+rust language,SELECT_RUST,
+enable rust,SELECT_RUST,
+use rust,SELECT_RUST,
+code in rust,SELECT_RUST,
+rust program,SELECT_RUST,
+set rust mode,SELECT_RUST,
+activate rust,SELECT_RUST,
+rust please,SELECT_RUST,
+change language to rust,SELECT_RUST,
+switch editor to rust,SELECT_RUST,
+rust editor,SELECT_RUST,
+open rust,SELECT_RUST,
+turn on rust mode,SELECT_RUST,
+code in rust language,SELECT_RUST,
+rust developer mode,SELECT_RUST,
+next line,SPLIT_LINE,
+go to next line,SPLIT_LINE,
+line break,SPLIT_LINE,
+start next line,SPLIT_LINE,

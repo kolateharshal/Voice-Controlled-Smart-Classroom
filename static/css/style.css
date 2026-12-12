@@ -1,0 +1,439 @@
+/* Base & Global Stylesheet - Voice-Controlled Smart Classroom */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* Modern Palette: Slate / Indigo / Deep Navy */
+  --color-bg-main: #f8fafc;
+  --color-bg-card: #ffffff;
+  --color-border: #e2e8f0;
+  
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94a3b8;
+
+  --color-brand-primary: #4f46e5;
+  --color-brand-hover: #4338ca;
+  --color-brand-light: #eef2ff;
+
+  --color-accent-teal: #0d9488;
+  --color-accent-blue: #0284c7;
+
+  --color-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --color-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --color-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+[data-theme="dark"] {
+  --color-bg-main: #0f172a;
+  --color-bg-card: #1e293b;
+  --color-border: #334155;
+
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #64748b;
+
+  --color-brand-primary: #6366f1;
+  --color-brand-hover: #818cf8;
+  --color-brand-light: #1e1b4b;
+
+  --color-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --color-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --color-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6);
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Common Card Styling */
+.card-custom {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--color-shadow-sm);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card-custom:hover {
+  box-shadow: var(--color-shadow-md);
+}
+
+/* Custom Buttons */
+.btn-brand {
+  background-color: var(--color-brand-primary);
+  color: #ffffff;
+  border: none;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 1.25rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-brand:hover {
+  background-color: var(--color-brand-hover);
+  color: #ffffff;
+}
+
+.btn-brand:active {
+  transform: scale(0.98);
+}
+
+/* Soft Form Controls */
+.form-control-custom {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.625rem 0.875rem;
+}
+
+.form-control-custom:focus {
+  border-color: var(--color-brand-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+  background-color: var(--color-bg-card);
+  color: var(--color-text-primary);
+}
+
+/* System Alerts */
+.alert-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1090;
+  max-width: 400px;
+}
+
+.alert-custom {
+  border-radius: var(--radius-md);
+  box-shadow: var(--color-shadow-md);
+  border: 1px solid transparent;
+}
+
+/* ─── Persistent Floating Microphone Control Button ─────────── */
+.sc-floating-mic-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 10px 25px -3px rgba(37, 99, 235, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.sc-floating-mic-btn:hover {
+  transform: scale(1.08) translateY(-2px);
+  box-shadow: 0 14px 28px -3px rgba(37, 99, 235, 0.6);
+}
+
+.sc-floating-mic-btn.sc-voice-listening {
+  background: #0f172a !important;
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+  animation: sc-mic-pulse 1.5s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+
+@keyframes sc-mic-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(239, 68, 68, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
+/* ─── Global Dark Theme Overrides for Profile & Dashboard ────── */
+[data-theme="dark"] body {
+  background-color: #0b1329 !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .sc-dashboard-root,
+[data-theme="dark"] .sc-layout,
+[data-theme="dark"] .sc-main {
+  background-color: #0b1329 !important;
+  color: #f1f5f9 !important;
+}
+
+[data-theme="dark"] .sc-navbar {
+  background-color: #111c38 !important;
+  border-bottom-color: #1e293b !important;
+}
+
+/* Bottom Status Bar matching navigation bar in dark mode */
+[data-theme="dark"] .sc-statusbar {
+  background-color: #111c38 !important;
+  border-top-color: #1e293b !important;
+}
+
+[data-theme="dark"] .sc-status-label {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .sc-badge-neutral {
+  background: #172448 !important;
+  color: #f1f5f9 !important;
+  border-color: #243462 !important;
+}
+
+[data-theme="dark"] .sc-logo-text {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .card,
+[data-theme="dark"] .card.bg-white,
+[data-theme="dark"] .sc-card {
+  background-color: #111c38 !important;
+  border-color: #1e293b !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .card .bg-light,
+[data-theme="dark"] .p-3.bg-light {
+  background-color: #172448 !important;
+  border-color: #243462 !important;
+}
+
+[data-theme="dark"] .text-dark,
+[data-theme="dark"] h1.text-dark,
+[data-theme="dark"] h2.text-dark,
+[data-theme="dark"] h3.text-dark,
+[data-theme="dark"] h4.text-dark,
+[data-theme="dark"] h5.text-dark,
+[data-theme="dark"] h6.text-dark {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .text-muted,
+[data-theme="dark"] small.text-muted {
+  color: #94a3b8 !important;
+}
+
+[data-theme="dark"] .sc-btn-light {
+  background-color: #172448 !important;
+  color: #e2e8f0 !important;
+  border-color: #243462 !important;
+}
+
+[data-theme="dark"] .sc-btn-light:hover {
+  background-color: #243462 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .sc-btn-icon {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .modal-content {
+  background-color: #111c38 !important;
+  border-color: #1e293b !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .modal-header.bg-light,
+[data-theme="dark"] .modal-footer.bg-light {
+  background-color: #172448 !important;
+  border-color: #243462 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .form-control {
+  background-color: #172448 !important;
+  border-color: #243462 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .form-control:focus {
+  background-color: #172448 !important;
+  border-color: #3b82f6 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .dropdown-menu,
+[data-theme="dark"] .sc-dropdown {
+  background-color: #111c38 !important;
+  border-color: #1e293b !important;
+}
+
+[data-theme="dark"] .dropdown-item {
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .dropdown-item:hover {
+  background-color: #172448 !important;
+  color: #ffffff !important;
+}
+
+/* Red Logout Button/Link in Dark Theme */
+[data-theme="dark"] .dropdown-item.text-danger,
+[data-theme="dark"] .dropdown-item[href*="logout"],
+[data-theme="dark"] .sc-link-danger,
+[data-theme="dark"] a[href*="logout"] {
+  color: #f87171 !important; /* Vivid Red */
+}
+
+[data-theme="dark"] .dropdown-item.text-danger:hover,
+[data-theme="dark"] .dropdown-item[href*="logout"]:hover,
+[data-theme="dark"] .sc-link-danger:hover,
+[data-theme="dark"] a[href*="logout"]:hover {
+  background-color: rgba(239, 68, 68, 0.15) !important;
+  color: #ef4444 !important;
+}
+
+[data-theme="dark"] .sc-btn-outline-danger {
+  color: #f87171 !important;
+  border-color: #ef4444 !important;
+}
+
+[data-theme="dark"] .sc-btn-outline-danger:hover {
+  background-color: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] hr {
+  border-color: #1e293b !important;
+  opacity: 1 !important;
+}
+
+/* ───────────────────────────────────────────────────────────────────
+   Interactive Smart Whiteboard Matching Theme for Presentation & Compiler
+   Matching Background: #1e293b, Border: #334155, Box-Shadow: 0 4px 24px rgba(0,0,0,0.35)
+   ─────────────────────────────────────────────────────────────────── */
+[data-theme="dark"] #presentations-section,
+[data-theme="dark"] #compiler-section,
+[data-theme="dark"] .sc-compiler-card {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
+[data-theme="dark"] #presentations-section .sc-card-header,
+[data-theme="dark"] #compiler-section .sc-card-header {
+  background: #1e293b !important;
+  border-bottom-color: #334155 !important;
+}
+
+/* Make Presentation Viewer & Section titles clearly visible in white */
+.sc-section-title {
+  color: inherit;
+}
+
+[data-theme="dark"] .sc-section-title,
+[data-theme="dark"] #presentations-section .sc-card-title h2,
+[data-theme="dark"] #compiler-section .sc-card-title h2 {
+  color: #ffffff !important;
+}
+
+/* Dropzone inside presentation viewer */
+[data-theme="dark"] .sc-presentation-body {
+  background: transparent !important;
+}
+
+[data-theme="dark"] #presentationDropZone {
+  background: #0f172a !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] #presentationDropZone h3 {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] #presentationDropZone p {
+  color: #94a3b8 !important;
+}
+
+/* Upload PPT Highlighting Color in Dark Theme (Vibrant Warm Amber / Orange) */
+[data-theme="dark"] #uploadPptBtn {
+  background-color: #f97316 !important; /* Bright Orange Accent */
+  border-color: #ea580c !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35) !important;
+  transition: all 0.2s ease !important;
+}
+
+[data-theme="dark"] #uploadPptBtn:hover {
+  background-color: #ea580c !important;
+  border-color: #c2410c !important;
+  color: #ffffff !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.45) !important;
+}
+
+[data-theme="dark"] #uploadPptBtn i {
+  color: #ffffff !important;
+}
+
+/* Compiler & Terminal Panels inside dark mode matching whiteboard toolbar (#0f172a) */
+[data-theme="dark"] .cw-compiler-panel {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+}
+
+[data-theme="dark"] .cw-panel-header {
+  background-color: #1e293b !important;
+  border-bottom-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .cw-panel-header span {
+  color: #f8fafc !important;
+}
+
+/* Coding Stdin Input: White Box as requested */
+#compilerStdinInput {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #cbd5e1 !important;
+  font-weight: 500 !important;
+}
+
+#compilerStdinInput::placeholder {
+  color: #64748b !important;
+}
+
+#compilerStdinInput:focus {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25) !important;
+}
+
+[data-theme="dark"] .cw-stdin-row {
+  background-color: #1e293b !important;
+  border-top-color: #334155 !important;
+}
+
+[data-theme="dark"] .cw-stdin-row span {
+  color: #f8fafc !important;
+}
+
+
+
